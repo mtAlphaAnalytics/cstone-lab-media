@@ -24,13 +24,15 @@ h1{font-size:36px;line-height:1.15;margin:0 0 10px} h2{font-size:20px;margin:44p
 .chart{position:relative} .chart svg{width:100%;height:auto;display:block} .card svg{display:block} .g{stroke:var(--grid);stroke-width:1} .z{stroke:var(--sec);stroke-width:1}
 .ax{fill:var(--sec);font-size:12px;font-family:Inter,sans-serif}
 .line{fill:none;stroke:var(--acc);stroke-width:2.2} .avg{stroke:var(--sec);stroke-dasharray:4 4} .cross{stroke:var(--sec);stroke-width:1}
-.legend{display:flex;flex-wrap:wrap;gap:8px 20px;color:var(--sec);font-size:13px;margin:4px 0 8px} .legend span{display:flex;align-items:center;gap:8px}
-.sw{display:inline-block;width:22px;height:0;border-top:2.4px solid var(--acc)} .sw.d{border-top:1.5px dashed var(--sec)}
+.legend{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;color:var(--sec);font-size:13px;margin:4px 0 8px} .legend span{display:flex;align-items:center;gap:8px}
+.sw{display:inline-block;width:22px;height:0;border-top:2.4px solid var(--acc)} .sw.d{border-top:1.5px dashed var(--sec)} .sw.b{height:10px;border:0;background:rgba(194,165,94,.18)}
 .tip{position:absolute;pointer-events:none;background:#161C25;border:1px solid var(--grid);border-radius:6px;padding:6px 10px;font-size:13px;display:none;white-space:nowrap}
 .tw{overflow-x:auto} table{width:100%;border-collapse:collapse;font-size:15px} th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--grid);white-space:nowrap}
 th{color:var(--sec);font-weight:600;font-size:13px} td:nth-child(n+2),th:nth-child(n+2){text-align:right}
 td .s{display:block;color:var(--sec);font-size:12px;white-space:normal;min-width:150px}
 .heat td{font-size:13px;padding:6px 8px;text-align:right} .heat td:first-child{text-align:left;color:var(--sec)} .heat tr.old{display:none} .heat.all tr.old{display:table-row}
+.wk .v{font-size:23px} .dl{background:transparent;border:1px solid var(--grid);color:var(--sec);border-radius:6px;padding:5px 12px;font:inherit;font-size:13px;cursor:pointer;margin-left:auto} .dl:hover{border-color:var(--acc);color:var(--txt)}
+.read{border-left:3px solid var(--acc);padding:4px 0 4px 16px;margin:22px 0 6px;font-size:17px;max-width:780px}
 .note{color:var(--sec);font-size:14px;max-width:780px} footer{margin-top:56px;border-top:1px solid var(--grid);padding-top:18px;color:var(--sec);font-size:13px}
 a{color:var(--acc)}
 </style></head>
