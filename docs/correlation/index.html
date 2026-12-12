@@ -1,0 +1,128 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cornerstone Correlation Index | Cornerstone Monitor</title><link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet"><style>
+:root{--bg:#0B0F14;--txt:#F2F4F7;--grid:#2A313C;--sec:#8A94A6;--acc:#C2A55E;--card:#10151C;--up:#3FB950;--dn:#F85149}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+.wrap{max-width:1000px;margin:0 auto;padding:28px 24px 64px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--grid);padding-bottom:18px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:.04em;color:var(--txt);text-decoration:none} .brand img{width:30px;height:30px}
+.crumb{color:var(--sec);font-size:14px} .crumb a{color:var(--sec)}
+@media(max-width:560px){header .crumb{display:none} h1{font-size:28px!important}}
+.tag{color:var(--acc);font-weight:600;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin:40px 0 6px}
+h1{font-size:36px;line-height:1.15;margin:0 0 10px} h2{font-size:20px;margin:44px 0 12px}
+.lead{color:var(--sec);font-size:17px;max-width:740px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin:28px 0}
+.k{border:1px solid var(--grid);border-radius:8px;padding:16px;background:var(--card)} .k .v{font-size:28px;font-weight:700} .k .l{color:var(--sec);font-size:13px}
+.acc{color:var(--acc)} .up{color:var(--up)} .dn{color:var(--dn)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin-top:28px}
+.card{display:block;border:1px solid var(--grid);border-radius:10px;padding:20px;background:var(--card);color:var(--txt);text-decoration:none;transition:border-color .15s}
+.card:hover{border-color:var(--acc)} .card .n{font-weight:700;font-size:18px} .card .w{color:var(--sec);font-size:14px;margin:4px 0 14px}
+.card .row{display:flex;align-items:flex-end;justify-content:space-between;gap:12px} .card .val{font-size:32px;font-weight:700;color:var(--acc)} .card .d{color:var(--sec);font-size:13px}
+.card .more{margin-top:12px;font-size:13px;color:var(--acc)} .card.soon{opacity:.55}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 10px} .btns button{background:transparent;border:1px solid var(--grid);color:var(--sec);border-radius:6px;padding:5px 12px;font:inherit;font-size:13px;cursor:pointer}
+.btns button.on{border-color:var(--acc);color:var(--txt)}
+.chart{position:relative} .chart svg{width:100%;height:auto;display:block} .card svg{display:block} .g{stroke:var(--grid);stroke-width:1} .z{stroke:var(--sec);stroke-width:1}
+.ax{fill:var(--sec);font-size:12px;font-family:Inter,sans-serif}
+.line{fill:none;stroke:var(--acc);stroke-width:2.2} .avg{stroke:var(--sec);stroke-dasharray:4 4} .cross{stroke:var(--sec);stroke-width:1}
+.legend{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;color:var(--sec);font-size:13px;margin:4px 0 8px} .legend span{display:flex;align-items:center;gap:8px}
+.sw{display:inline-block;width:22px;height:0;border-top:2.4px solid var(--acc)} .sw.d{border-top:1.5px dashed var(--sec)} .sw.b{height:10px;border:0;background:rgba(194,165,94,.18)}
+.tip{position:absolute;pointer-events:none;background:#161C25;border:1px solid var(--grid);border-radius:6px;padding:6px 10px;font-size:13px;display:none;white-space:nowrap}
+.tw{overflow-x:auto} table{width:100%;border-collapse:collapse;font-size:15px} th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--grid);white-space:nowrap}
+th{color:var(--sec);font-weight:600;font-size:13px} td:nth-child(n+2),th:nth-child(n+2){text-align:right}
+td .s{display:block;color:var(--sec);font-size:12px;white-space:normal;min-width:150px}
+.heat td{font-size:13px;padding:6px 8px;text-align:right} .heat td:first-child{text-align:left;color:var(--sec)} .heat tr.old{display:none} .heat.all tr.old{display:table-row}
+.wk .v{font-size:23px} .dl{background:transparent;border:1px solid var(--grid);color:var(--sec);border-radius:6px;padding:5px 12px;font:inherit;font-size:13px;cursor:pointer;margin-left:auto} .dl:hover{border-color:var(--acc);color:var(--txt)}
+.read{border-left:3px solid var(--acc);padding:4px 0 4px 16px;margin:22px 0 6px;font-size:17px;max-width:780px}
+.note{color:var(--sec);font-size:14px;max-width:780px} footer{margin-top:56px;border-top:1px solid var(--grid);padding-top:18px;color:var(--sec);font-size:13px}
+a{color:var(--acc)}
+</style></head>
+<body><div class="wrap"><header><a class="brand" href="../"><img src="../logo.png" alt="">CORNERSTONE MONITOR</a>
+<div class="crumb">Cornerstone Lab · systematic equity research</div></header><div class="crumb" style="margin-top:22px"><a href="../">Monitor</a> / Cornerstone Correlation Index</div>
+<div class="tag">Cornerstone Correlation Index</div><h1>How closely the 500 largest US stocks move together</h1><p class="lead">The average correlation between the daily returns of every pair of the 500 largest US companies over the last three months. Low readings mean stocks are moving on their own news; high readings mean a common driver dominates.</p>
+<p class="read">At 21.10%, the Correlation Index is higher than 32.63% of all readings since March 1999. It is 47.25 points below the series high of 68.35%, set in Sep 2011. Eight in ten readings fall between 14.33% and 44.60%; today is inside that range.</p>
+<div class="kpis"><div class="k"><div class="v acc">21.10%</div><div class="l">Latest reading, 11 December 2026 (+2.54 pts since previous)</div></div></div>
+<div class="cw"><div class="btns range"><button data-y="3">3Y</button><button data-y="10">10Y</button><button data-y="0" class="on">Since 1999</button></div>
+<div class="kpis wk" style="margin-top:12px"></div>
+<div class="legend"><span><i class="sw"></i>Cornerstone Correlation Index</span><span><i class="sw d"></i>Average since 1999 28.21%</span><span><i class="sw b"></i>Normal range, 10th to 90th percentile</span><button class="dl">Download chart</button></div>
+<div class="chart" id="c1"><div class="svgwrap"></div><div class="tip"></div></div></div>
+
+<h2>Methodology</h2><p class="note">At the start of each three-month window, the 500 largest US domestic common stocks by market value are fixed, including companies that later delisted. For every pair of them, daily total returns over the window are correlated, and the index is the average of those correlations (497 companies at the latest reading; a company needs returns on at least 80% of the trading days). Each monthly reading covers the three calendar months to that month-end, so consecutive readings share two months of data. The current reading covers the last two full months and the current month to date. History begins with the window ending March 1999. Any change to this methodology will be recorded on this page.</p>
+<p class="note">Updated: Monthly, with the current month refreshed when the data updates.</p>
+<h2>Citation</h2><p class="note">Free to cite with attribution: "Cornerstone Correlation Index, Cornerstone Lab". Data as of 11 December 2026.</p>
+
+<script>
+function cmChart(el, D){
+  const L=48,R=12,T=16,B=32, M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  const tip=el.querySelector('.tip'); let cur=0;
+  function nice(span){const raw=span/5, mag=Math.pow(10,Math.floor(Math.log10(raw)));
+    for(const k of [1,2,2.5,5,10]) if(k*mag>=raw) return k*mag; return 10*mag;}
+  function fmtD(t){const d=new Date(t); return D.monthly?`${M[d.getUTCMonth()]} ${d.getUTCFullYear()}`:`${d.getUTCDate()} ${M[d.getUTCMonth()]} ${d.getUTCFullYear()}`;}
+  function kpis(ts,vs,years){const box=el.parentNode.querySelector('.wk'); if(!box) return;
+    const n=vs.length, last=vs[n-1], u=D.unit; let iH=0,iL=0; vs.forEach((v,i)=>{if(v>vs[iH])iH=i; if(v<vs[iL])iL=i;});
+    const avg=vs.reduce((a,b)=>a+b,0)/n, rank=vs.filter(v=>v<last).length/(n)*100, ch=last-vs[0];
+    const win=years?(years==1?'last year':`last ${years} years`):'full history';
+    const first=D.names?`<div class="k"><div class="v acc">${last>=0?'+':''}${last.toFixed(2)}${u}</div><div class="l">${D.names[D.key]}, 12 months to ${fmtD(ts[n-1])}</div></div>`
+      :`<div class="k"><div class="v">${ch>=0?'+':''}${ch.toFixed(2)} pts</div><div class="l">Change since ${fmtD(ts[0])}</div></div>`;
+    box.innerHTML=first+
+      `<div class="k"><div class="v">${avg.toFixed(2)}${u}</div><div class="l">Average, ${win}</div></div>`+
+      `<div class="k"><div class="v">${vs[iL].toFixed(2)} to ${vs[iH].toFixed(2)}${u}</div><div class="l">Low ${fmtD(ts[iL])}, high ${fmtD(ts[iH])}</div></div>`+
+      `<div class="k"><div class="v">${rank.toFixed(2)}</div><div class="l">Percentile of the latest reading within the ${win}</div></div>`;
+    const wl=el.parentNode.querySelector('.wlabel'); if(wl) wl.textContent=win;}
+  function exportPNG(){const svg=el.querySelector('svg'); if(!svg) return; const vb=svg.viewBox.baseVal, W=vb.width, H=vb.height;
+    const css=`.g{stroke:#2A313C;stroke-width:1}.z{stroke:#8A94A6;stroke-width:1}.ax{fill:#8A94A6;font-size:12px;font-family:Inter,Helvetica,Arial,sans-serif}.line{fill:none;stroke:#C2A55E;stroke-width:2.2}.avg{stroke:#8A94A6;stroke-dasharray:4 4}.cross,.cd,.hit{display:none}`;
+    const inner=svg.innerHTML, P=24, TH=78, FH=40, TW=W+2*P, TT=H+TH+FH;
+    const items=(D.legend||[]).map(it=>({...it,label:it.label.replace('{name}',D.names?D.names[D.key]:'')}));
+    const title=D.names?`Cornerstone Factor Monitor · ${D.names[D.key]}`:(D.title||''); const esc=x=>x.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+    const out=`<svg xmlns="http://www.w3.org/2000/svg" width="${TW}" height="${TT}" viewBox="0 0 ${TW} ${TT}"><style>${css}</style><rect width="100%" height="100%" fill="#0B0F14"/>`+
+      `<text x="${P}" y="34" fill="#F2F4F7" font-family="Inter,Helvetica,Arial,sans-serif" font-size="20" font-weight="700">${esc(title)}</text>`+
+      (()=>{let x=P,o='';for(const it of items){const sw=it.t==='line'?`<line x1="${x}" x2="${x+22}" y1="56" y2="56" stroke="#C2A55E" stroke-width="2.4"/>`:it.t==='dash'?`<line x1="${x}" x2="${x+22}" y1="56" y2="56" stroke="#8A94A6" stroke-width="1.5" stroke-dasharray="4 4"/>`:`<rect x="${x}" y="51" width="22" height="10" fill="#C2A55E" fill-opacity="0.18"/>`;
+        o+=sw+`<text x="${x+30}" y="60" fill="#8A94A6" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13">${esc(it.label)}</text>`; x+=30+it.label.length*7.2+26;} return o;})()+
+      `<g transform="translate(${P},${TH})">${inner}</g>`+
+      `<text x="${P}" y="${TT-14}" fill="#8A94A6" font-family="Inter,Helvetica,Arial,sans-serif" font-size="12">Cornerstone Lab · monitor.cstone-lab.com · data as of ${esc(D.asof||'')}. Research and education only.</text></svg>`;
+    const img=new Image(); img.onload=()=>{const c=document.createElement('canvas'); c.width=TW*2; c.height=TT*2; const x=c.getContext('2d'); x.scale(2,2); x.drawImage(img,0,0);
+      c.toBlob(b=>{const a=document.createElement('a'); a.href=URL.createObjectURL(b); a.download=(D.file||'cornerstone-chart')+'.png'; a.click(); setTimeout(()=>URL.revokeObjectURL(a.href),2000);});};
+    img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(out);}
+  const dl=el.parentNode.querySelector('.dl'); if(dl) dl.addEventListener('click',exportPNG);
+  function draw(years){ cur=years; const W=Math.max(300,el.clientWidth), H=W<600?Math.round(W*0.72):380;
+    const all=D.t.map(t=>new Date(t+'T00:00:00Z').getTime()), V=D.s[D.key], end=all[all.length-1];
+    const start=years? end-years*365.25*864e5 : all[0];
+    const idx=all.map((t,i)=>i).filter(i=>all[i]>=start&&V[i]!==null);
+    const ts=idx.map(i=>all[i]), vs=idx.map(i=>V[i]);
+    const x0=ts[0],x1=ts[ts.length-1]; const hasB=D.base!==null;
+    const band=D.band?D.band[D.key]:null;
+    let mn=Math.min(...vs,hasB?D.base:Infinity,band?band[0]:Infinity), mx=Math.max(...vs,hasB?D.base:-Infinity,band?band[1]:-Infinity);
+    const step=nice(mx-mn), dec=step>=1?0:(step>=0.5?1:2);
+    let lo=Math.floor(mn/step)*step; if(mn-lo<step*0.25) lo-=step; if(mn>=0&&lo<0) lo=0;
+    let hi=Math.ceil(mx/step)*step; if(hi-mx<step*0.25) hi+=step;
+    const X=t=>L+(t-x0)/(x1-x0)*(W-L-R), Y=v=>T+(1-(v-lo)/(hi-lo))*(H-T-B);
+    let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="History">`;
+    for(let v=lo;v<=hi+1e-9;v+=step){const vv=Math.abs(v)<1e-9?0:v; s+=`<line x1="${L}" x2="${W-R}" y1="${Y(vv)}" y2="${Y(vv)}" class="${vv===0&&lo<0?'z':'g'}"/><text x="${L-8}" y="${Y(vv)+4}" class="ax" text-anchor="end">${vv.toFixed(dec)}${D.unit}</text>`;}
+    const spanY=(x1-x0)/(365.25*864e5);
+    if(spanY>2.5){const y0=new Date(x0).getUTCFullYear(),y1=new Date(x1).getUTCFullYear();
+      const every=[1,2,5,10,20].find(k=>(W-L-R)/(spanY/k)>=56)||20;
+      let lastx=-1e9; for(let y=y0;y<=y1;y++){if(y%every) continue; const t=Date.UTC(y,0,1); if(t<x0) continue; const xx=X(t); if(xx-lastx<56||xx>W-R-20||xx<L+16) continue; s+=`<text x="${xx}" y="${H-12}" class="ax" text-anchor="middle">${y}</text>`; lastx=xx;}}
+    else {let lastx=-1e9; for(let i=1;i<ts.length;i++){const d=new Date(ts[i]),p=new Date(ts[i-1]); if(d.getUTCMonth()!=p.getUTCMonth()&&d.getUTCMonth()%3==0){const xx=X(ts[i]); if(xx-lastx>64&&xx<W-R-24){s+=`<text x="${xx}" y="${H-12}" class="ax" text-anchor="middle">${M[d.getUTCMonth()]} ${String(d.getUTCFullYear()).slice(2)}</text>`; lastx=xx;}}}}
+    if(band) s+=`<rect x="${L}" y="${Y(band[1])}" width="${W-L-R}" height="${Y(band[0])-Y(band[1])}" fill="#C2A55E" fill-opacity="0.08"/>`;
+    if(hasB&&D.base>=lo&&D.base<=hi&&!(D.base===0&&lo<0)) s+=`<line x1="${L}" x2="${W-R}" y1="${Y(D.base)}" y2="${Y(D.base)}" class="avg"/>`;
+    s+=`<polyline class="line" points="${ts.map((t,i)=>X(t).toFixed(1)+','+Y(vs[i]).toFixed(1)).join(' ')}"/>`;
+    s+=`<line class="cross cx" y1="${T}" y2="${H-B}" style="display:none"/><circle class="cd" r="4.5" fill="#F2F4F7" style="display:none"/>`;
+    s+=`<rect x="${L}" y="${T}" width="${W-L-R}" height="${H-T-B}" fill="transparent" class="hit"/></svg>`;
+    el.querySelector('.svgwrap').innerHTML=s; kpis(ts,vs,years);
+    const svg=el.querySelector('svg'), hit=svg.querySelector('.hit'), cx=svg.querySelector('.cx'), cd=svg.querySelector('.cd');
+    function move(ev){const r=svg.getBoundingClientRect(); const px=(ev.touches?ev.touches[0].clientX:ev.clientX)-r.left; const sx=px*W/r.width;
+      const t=x0+(sx-L)/(W-L-R)*(x1-x0); let k=0,b=Infinity; ts.forEach((u,i)=>{const dd=Math.abs(u-t); if(dd<b){b=dd;k=i;}});
+      const xx=X(ts[k]), yy=Y(vs[k]); cx.setAttribute('x1',xx);cx.setAttribute('x2',xx);cx.style.display='';cd.setAttribute('cx',xx);cd.setAttribute('cy',yy);cd.style.display='';
+      const d=new Date(ts[k]); const ds=D.monthly?`${M[d.getUTCMonth()]} ${d.getUTCFullYear()}`:`${d.getUTCDate()} ${M[d.getUTCMonth()]} ${d.getUTCFullYear()}`;
+      tip.innerHTML=`<b>${vs[k].toFixed(2)}${D.unit}</b> · ${ds}`;
+      tip.style.display='block'; const left=xx*r.width/W; tip.style.left=Math.min(Math.max(left-70,0),r.width-170)+'px'; tip.style.top=Math.max(yy*r.height/H-46,0)+'px';}
+    function out(){cx.style.display='none';cd.style.display='none';tip.style.display='none';}
+    hit.addEventListener('mousemove',move); hit.addEventListener('touchmove',move,{passive:true}); hit.addEventListener('mouseleave',out); hit.addEventListener('touchend',out);
+  }
+  el.parentNode.querySelectorAll('.btns.range button').forEach(b=>b.addEventListener('click',()=>{b.parentNode.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');draw(+b.dataset.y);}));
+  el.parentNode.querySelectorAll('.btns.series button').forEach(b=>b.addEventListener('click',()=>{b.parentNode.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');D.key=b.dataset.k;
+    const lg=el.parentNode.querySelector('.lname'); if(lg) lg.textContent=b.dataset.n; draw(cur);}));
+  draw(0); let rt; window.addEventListener('resize',()=>{clearTimeout(rt); rt=setTimeout(()=>draw(cur),150);});
+}
+</script><script>cmChart(document.getElementById('c1'),{"t": ["1999-03-31", "1999-04-30", "1999-05-28", "1999-06-30", "1999-07-30", "1999-08-31", "1999-09-30", "1999-10-29", "1999-11-30", "1999-12-31", "2000-01-31", "2000-02-29", "2000-03-31", "2000-04-28", "2000-05-31", "2000-06-30", "2000-07-31", "2000-08-31", "2000-09-29", "2000-10-31", "2000-11-30", "2000-12-29", "2001-01-31", "2001-02-28", "2001-03-30", "2001-04-30", "2001-05-31", "2001-06-29", "2001-07-31", "2001-08-31", "2001-09-28", "2001-10-31", "2001-11-30", "2001-12-31", "2002-01-31", "2002-02-28", "2002-03-28", "2002-04-30", "2002-05-31", "2002-06-28", "2002-07-31", "2002-08-30", "2002-09-30", "2002-10-31", "2002-11-29", "2002-12-31", "2003-01-31", "2003-02-28", "2003-03-31", "2003-04-30", "2003-05-30", "2003-06-30", "2003-07-31", "2003-08-29", "2003-09-30", "2003-10-31", "2003-11-28", "2003-12-31", "2004-01-30", "2004-02-27", "2004-03-31", "2004-04-30", "2004-05-28", "2004-06-30", "2004-07-30", "2004-08-31", "2004-09-30", "2004-10-29", "2004-11-30", "2004-12-31", "2005-01-31", "2005-02-28", "2005-03-31", "2005-04-29", "2005-05-31", "2005-06-30", "2005-07-29", "2005-08-31", "2005-09-30", "2005-10-31", "2005-11-30", "2005-12-30", "2006-01-31", "2006-02-28", "2006-03-31", "2006-04-28", "2006-05-31", "2006-06-30", "2006-07-31", "2006-08-31", "2006-09-29", "2006-10-31", "2006-11-30", "2006-12-29", "2007-01-31", "2007-02-28", "2007-03-30", "2007-04-30", "2007-05-31", "2007-06-29", "2007-07-31", "2007-08-31", "2007-09-28", "2007-10-31", "2007-11-30", "2007-12-31", "2008-01-31", "2008-02-29", "2008-03-31", "2008-04-30", "2008-05-30", "2008-06-30", "2008-07-31", "2008-08-29", "2008-09-30", "2008-10-31", "2008-11-28", "2008-12-31", "2009-01-30", "2009-02-27", "2009-03-31", "2009-04-30", "2009-05-29", "2009-06-30", "2009-07-31", "2009-08-31", "2009-09-30", "2009-10-30", "2009-11-30", "2009-12-31", "2010-01-29", "2010-02-26", "2010-03-31", "2010-04-30", "2010-05-28", "2010-06-30", "2010-07-30", "2010-08-31", "2010-09-30", "2010-10-29", "2010-11-30", "2010-12-31", "2011-01-31", "2011-02-28", "2011-03-31", "2011-04-29", "2011-05-31", "2011-06-30", "2011-07-29", "2011-08-31", "2011-09-30", "2011-10-31", "2011-11-30", "2011-12-30", "2012-01-31", "2012-02-29", "2012-03-30", "2012-04-30", "2012-05-31", "2012-06-29", "2012-07-31", "2012-08-31", "2012-09-28", "2012-10-31", "2012-11-30", "2012-12-31", "2013-01-31", "2013-02-28", "2013-03-28", "2013-04-30", "2013-05-31", "2013-06-28", "2013-07-31", "2013-08-30", "2013-09-30", "2013-10-31", "2013-11-29", "2013-12-31", "2014-01-31", "2014-02-28", "2014-03-31", "2014-04-30", "2014-05-30", "2014-06-30", "2014-07-31", "2014-08-29", "2014-09-30", "2014-10-31", "2014-11-28", "2014-12-31", "2015-01-30", "2015-02-27", "2015-03-31", "2015-04-30", "2015-05-29", "2015-06-30", "2015-07-31", "2015-08-31", "2015-09-30", "2015-10-30", "2015-11-30", "2015-12-31", "2016-01-29", "2016-02-29", "2016-03-31", "2016-04-29", "2016-05-31", "2016-06-30", "2016-07-29", "2016-08-31", "2016-09-30", "2016-10-31", "2016-11-30", "2016-12-30", "2017-01-31", "2017-02-28", "2017-03-31", "2017-04-28", "2017-05-31", "2017-06-30", "2017-07-31", "2017-08-31", "2017-09-29", "2017-10-31", "2017-11-30", "2017-12-29", "2018-01-31", "2018-02-28", "2018-03-29", "2018-04-30", "2018-05-31", "2018-06-29", "2018-07-31", "2018-08-31", "2018-09-28", "2018-10-31", "2018-11-30", "2018-12-31", "2019-01-31", "2019-02-28", "2019-03-29", "2019-04-30", "2019-05-31", "2019-06-28", "2019-07-31", "2019-08-30", "2019-09-30", "2019-10-31", "2019-11-29", "2019-12-31", "2020-01-31", "2020-02-28", "2020-03-31", "2020-04-30", "2020-05-29", "2020-06-30", "2020-07-31", "2020-08-31", "2020-09-30", "2020-10-30", "2020-11-30", "2020-12-31", "2021-01-29", "2021-02-26", "2021-03-31", "2021-04-30", "2021-05-28", "2021-06-30", "2021-07-30", "2021-08-31", "2021-09-30", "2021-10-29", "2021-11-30", "2021-12-31", "2022-01-31", "2022-02-28", "2022-03-31", "2022-04-29", "2022-05-31", "2022-06-30", "2022-07-29", "2022-08-31", "2022-09-30", "2022-10-31", "2022-11-30", "2022-12-30", "2023-01-31", "2023-02-28", "2023-03-31", "2023-04-28", "2023-05-31", "2023-06-30", "2023-07-31", "2023-08-31", "2023-09-29", "2023-10-31", "2023-11-30", "2023-12-29", "2024-01-31", "2024-02-29", "2024-03-28", "2024-04-30", "2024-05-31", "2024-06-28", "2024-07-31", "2024-08-30", "2024-09-30", "2024-10-31", "2024-11-29", "2024-12-31", "2025-01-31", "2025-02-28", "2025-03-31", "2025-04-30", "2025-05-30", "2025-06-30", "2025-07-31", "2025-08-29", "2025-09-30", "2025-10-31", "2025-11-28", "2025-12-31", "2026-01-30", "2026-02-27", "2026-03-31", "2026-04-30", "2026-05-29", "2026-06-30", "2026-07-31", "2026-08-31", "2026-09-30", "2026-10-30", "2026-11-30", "2026-12-11"], "s": {"v": [16.4586, 12.6358, 12.3603, 10.8605, 14.045, 14.0219, 15.5788, 19.5634, 16.3401, 12.7912, 11.5808, 11.5827, 14.9346, 16.3864, 17.923, 15.4356, 11.4827, 7.3557, 7.4393, 10.8385, 12.1996, 14.7135, 14.3268, 13.6882, 16.2858, 23.5083, 25.5569, 21.5729, 17.3851, 15.7692, 24.3544, 25.2325, 26.0277, 18.9772, 17.8846, 20.5766, 20.9611, 21.6893, 22.1149, 24.2645, 36.4107, 40.5553, 43.4456, 40.9889, 37.8364, 35.041, 34.1833, 35.0587, 42.1722, 39.4379, 38.7815, 30.6847, 28.5095, 26.0739, 25.6842, 25.008, 25.6539, 21.8826, 19.0601, 16.8874, 23.3564, 27.783, 30.5385, 25.5716, 23.0048, 24.2624, 23.6956, 24.6421, 20.2854, 20.2264, 21.853, 22.6618, 23.6797, 27.3812, 28.0852, 26.7114, 19.5942, 18.2424, 19.0675, 25.4355, 23.6257, 23.9424, 16.5373, 17.2161, 16.4279, 15.4083, 19.8978, 29.8461, 33.3575, 30.7885, 21.7031, 13.764, 14.8348, 15.229, 16.5307, 23.6807, 31.6269, 32.9832, 27.4167, 25.9285, 33.9275, 39.3818, 39.5485, 35.1926, 35.1766, 34.7508, 34.7717, 32.2902, 35.9999, 37.1472, 34.0872, 29.1942, 25.1134, 26.5127, 40.3099, 56.4785, 60.5063, 61.287, 58.1404, 49.8056, 50.167, 47.4616, 44.9198, 33.9716, 36.4926, 35.2613, 32.5481, 37.0323, 39.5283, 40.3812, 33.3149, 35.4695, 34.9093, 34.8002, 51.5199, 59.1619, 61.0319, 53.6435, 45.906, 40.346, 35.7388, 28.7928, 27.4741, 21.926, 29.5896, 30.379, 30.8665, 33.0651, 38.3322, 67.9403, 68.3541, 67.6765, 59.3857, 56.5336, 50.0459, 29.8521, 19.8537, 29.7449, 35.6806, 44.2177, 42.2335, 39.4371, 28.0007, 24.2734, 29.7086, 31.06, 32.5938, 31.3988, 28.6318, 33.8782, 31.1358, 39.509, 34.0687, 35.9959, 25.4755, 31.1159, 27.724, 28.3845, 28.7975, 31.1386, 31.6538, 31.1298, 27.569, 24.1678, 21.0556, 22.3843, 27.0397, 36.1617, 31.906, 35.2008, 32.8672, 34.3861, 33.586, 26.5466, 29.1509, 26.9114, 29.651, 44.7419, 51.1289, 47.2629, 36.5809, 31.0771, 40.2942, 41.4768, 37.9436, 29.0486, 24.9945, 33.4523, 33.5409, 32.0081, 27.7264, 25.6825, 23.1221, 15.4586, 15.0277, 13.8752, 15.0415, 16.7485, 19.2515, 16.5823, 14.5432, 16.7358, 14.3419, 12.7924, 7.4417, 8.2638, 11.8165, 35.9907, 41.2905, 44.257, 33.1322, 24.4995, 15.5931, 13.6588, 11.8194, 26.8327, 29.6653, 42.0244, 42.6442, 42.1002, 25.858, 17.596, 25.8761, 23.3794, 23.8449, 34.145, 31.0745, 33.1889, 16.4656, 18.5112, 16.14, 35.7377, 63.3738, 62.99, 61.4993, 47.8293, 37.0145, 32.286, 25.5915, 30.6585, 29.693, 21.1709, 18.0517, 19.4659, 22.8666, 20.2812, 23.1255, 20.6609, 23.016, 18.5971, 21.5631, 20.3984, 22.3267, 24.743, 26.69, 30.1771, 31.4569, 35.417, 40.1766, 47.1239, 45.606, 44.0094, 41.5755, 48.4329, 47.9459, 46.0774, 39.8876, 32.3887, 32.3134, 29.5301, 28.8949, 21.5179, 19.2458, 18.837, 17.9772, 23.1511, 26.4968, 26.5328, 23.7943, 19.4897, 16.2567, 18.6114, 19.0387, 17.0209, 14.3486, 19.7148, 21.0322, 21.1433, 14.9895, 18.8076, 20.1753, 18.8396, 20.0642, 46.3747, 48.5917, 48.7255, 18.8664, 14.3982, 12.8527, 14.3266, 15.3184, 15.6162, 14.2917, 9.8647, 13.4454, 14.0918, 14.0821, 8.7157, 7.0329, 7.0154, 7.5195, 9.3188, 18.5624, 21.1048]}, "key": "v", "base": 28.2071, "unit": "%", "monthly": false, "band": {"v": [14.3267, 44.5964]}, "title": "Cornerstone Correlation Index", "asof": "11 December 2026", "file": "correlation-2026-12-11", "legend": [{"t": "line", "label": "Cornerstone Correlation Index"}, {"t": "dash", "label": "Average since 1999 28.21%"}, {"t": "band", "label": "Normal range, 10th to 90th percentile"}]});</script>
+<footer>Cornerstone Lab analysis. Research and education only. Not investment advice and not an offer of any financial product.<br>
+<a href="https://www.instagram.com/cstone_lab/">Instagram</a> · <a href="https://cstone-lab.com/">cstone-lab.com</a></footer></div></body></html>
