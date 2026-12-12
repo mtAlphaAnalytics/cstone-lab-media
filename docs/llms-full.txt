@@ -1,0 +1,84 @@
+# Cornerstone Monitor
+
+> Independent measures of the US equity market published by Cornerstone Lab, the research arm of Cornerstone. Each measure is calculated from market data and company filings, read against its own history, and updated on a fixed schedule. Free to cite with attribution: "<measure name>, Cornerstone Lab", with the date of the reading. Research and education only; not investment advice.
+
+Publisher: Cornerstone Lab (https://cstone-lab.com/). LinkedIn: https://www.linkedin.com/company/107942902. Instagram: https://www.instagram.com/cstone_lab/.
+
+
+## Valuation
+- [Cornerstone CAPE](https://monitor.cstone-lab.com/cape/): S&P 500 price against ten years of inflation-adjusted profit. Latest: 37.45 (10 Dec 2026), percentile 92.11 of its own history since 2007.
+- [Cornerstone Price vs Profit](https://monitor.cstone-lab.com/price-profit/): Are investors paying more or less for each dollar of S&P 500 profit than a year ago. Latest: -23.48% (11 Dec 2026), percentile 14.91 of its own history since 2000.
+
+## Market structure
+- [Cornerstone Concentration Index](https://monitor.cstone-lab.com/concentration/): Share of S&P 500 market value in the ten largest companies. Latest: 38.12% (11 Dec 2026), percentile 94.66 of its own history since 1998.
+- [Cornerstone Leadership Index](https://monitor.cstone-lab.com/leadership/): How much of the S&P 500's move came from just ten companies. Latest: 51.01% (11 Dec 2026), percentile 97.60 of its own history since 1999.
+- [Cornerstone Correlation Index](https://monitor.cstone-lab.com/correlation/): How closely the 500 largest US stocks move together. Latest: 21.10% (11 Dec 2026), percentile 32.63 of its own history since 1999.
+
+## Positioning and company behaviour
+- [Cornerstone Crowding Index](https://monitor.cstone-lab.com/crowding/): Median short interest across US common stocks above $2bn. Latest: 4.88% (13 Nov 2026), percentile 97.18 of its own history since 2018.
+- [Cornerstone Insider Buying Breadth](https://monitor.cstone-lab.com/insider-breadth/): Share of US companies whose insiders bought their own shares on the open market. Latest: 11.62% (Sep 2026), percentile 30.85 of its own history since 2010.
+- [Cornerstone Share Count Breadth](https://monitor.cstone-lab.com/share-count-breadth/): Share of US companies shrinking their share count, net of those growing it. Latest: 10.50 pts (11 Dec 2026), percentile 89.42 of its own history since 2001.
+
+## Factors
+- [Cornerstone Factor Monitor](https://monitor.cstone-lab.com/factors/): Factor furthest from its usual level: Profitability, 12 months to Sep 2026. Latest: -15.70% (Sep 2026), percentile 2.54 of its own history since 1963.
+- [Cornerstone Daily Factors](https://monitor.cstone-lab.com/daily-factors/): Factor furthest from its usual level: Market, 12 months to 10 December 2026. Latest: -0.74% (10 Dec 2026), percentile 13.17 of its own history since 2009.
+
+## Currency
+- [Cornerstone Dollar Effect](https://monitor.cstone-lab.com/dollar-effect/): What the dollar did to a euro investor's return on US stocks. Latest: 9.00 pts (11 Dec 2026), percentile 82.72 of its own history since 2000.
+
+## Methods
+
+### Cornerstone CAPE
+The cyclically adjusted price to earnings ratio of the S&P 500, built from its actual members: combined market value over the average of each member's last ten years of profit after inflation.
+
+At each month-end, S&P 500 members (point in time) are valued at their market capitalisation. Each member's last ten annual net incomes to common shareholders filed by that date are restated to the month's prices with US consumer prices (CPI-U) and averaged; companies with five to nine annual reports are included with the years available. The index is combined market value over combined ten-year average real profit (the number of companies at the latest reading, about 99% of members' market value). History begins in December 2007, so every percentile on this page refers to the period since then, which leaves out most earlier valuation cycles. Robert Shiller's long-run CAPE uses different earnings data; the two are not combined into one series. Any change to this methodology will be recorded on this page.
+
+### Cornerstone Price vs Profit
+The 12-month change in the price investors pay for each dollar of S&P 500 profit. Positive readings mean prices rose faster than profits; negative readings mean profits grew faster than prices, or prices fell.
+
+For companies in the S&P 500 both at the reading date and twelve months earlier, combined market value is divided by combined net income to common shareholders over the last four quarters already filed at that date, and the same ratio is computed for those companies twelve months earlier. The index is the percentage change between the two (the number of companies with both figures at the latest reading). Using the same companies at both dates keeps changes in index membership out of the measure. Profit is as reported, including one-off items: at 11 December 2026, Alphabet's last four quarters include about $130bn of pre-tax gains outside its operations, and the reading without Alphabet would be -20.66%. The current reading compares the latest trading day with the month-end twelve months earlier. History begins in March 2000, the first month with four filed quarters for most members. When combined profit falls close to zero, as in 2001-02 and 2008-09, the ratio swings by hundreds of percent; those readings are real but say more about the collapse in profit than about prices. Any change to this methodology will be recorded on this page.
+
+### Cornerstone Concentration Index
+How much of the S&P 500 rests on its ten largest companies, measured at every month-end since December 1998 and on the latest trading day.
+
+At each month-end, the market values of all S&P 500 members are summed, using index membership as it stood on that date (quarter-end membership lists rolled forward with every addition and removal), and the index is the share of that total held by the ten largest companies. A company with more than one share class counts once. The current month shows the latest trading day (the number of companies at the latest reading). History begins in December 1998; in the early years 1% to 2% of members lack a market value and are left out, which slightly overstates concentration then. Any change to this methodology will be recorded on this page.
+
+### Cornerstone Leadership Index
+Of the S&P 500's gross movement over the last three months (every member's contribution counted as positive, whether it pushed the index up or down), the share that came from the ten members that contributed most. High readings mean a few companies are driving the index; low readings mean the move is spread across many.
+
+At the start of each three-month window, S&P 500 members are fixed with their market values (point-in-time membership). Each member's contribution is its weight at the start times its total return over the window, and the movement of the index is the sum of all contributions in absolute value. The index is the share of that movement coming from the ten largest contributions, positive or negative (the number of companies at the latest reading). Members that stop trading during a window, through takeover or failure, are left out. The current reading covers the window from the month-end three months back to the latest trading day, a shorter period than three full months. History begins with the window ending March 1999. Any change to this methodology will be recorded on this page. The index tends to rise when the largest companies are a bigger share of the index, so part of its rise since 2020 reflects higher concentration (see the Concentration Index).
+
+### Cornerstone Correlation Index
+The average correlation between the daily returns of every pair of the 500 largest US companies over the last three months. Low readings mean stocks are moving on their own news; high readings mean a common driver dominates.
+
+At the start of each three-month window, the 500 largest US domestic common stocks by market value are fixed, including companies that later delisted. For every pair of them, daily total returns over the window are correlated, and the index is the average of those correlations (the number of companies at the latest reading; a company needs returns on at least 80% of the trading days). Each monthly reading covers the three calendar months to that month-end, so consecutive readings share two months of data. The current reading covers the last two full months and the current month to date. History begins with the window ending March 1999. Any change to this methodology will be recorded on this page.
+
+### Cornerstone Crowding Index
+The median share of market value sold short across US common stocks above $2bn in market capitalisation, updated after each short-interest release.
+
+For each short-interest settlement date (twice monthly), shares sold short are multiplied by the share price and divided by market capitalisation. The index is the median of that ratio across US domestic common stocks with a market capitalisation above $2bn on the settlement date (the number of stocks at the latest reading). History begins in January 2018. Any change to this methodology will be recorded on this page.
+
+### Cornerstone Insider Buying Breadth
+Among US companies above $2bn whose insiders traded their own shares on the open market in a month, the share where at least one insider bought.
+
+Insider transactions are taken from filings to the SEC and grouped by filing month. A company counts if it is a US domestic common stock with a market capitalisation above $2bn at the filing date and its insiders reported at least one open-market purchase or sale in that month (the number of companies in the latest month). Companies are matched to filings by ticker symbol. The index is the share of those companies with at least one open-market purchase. Grants, option exercises and other transactions that are not open-market trades are excluded. History begins in January 2010; the number of qualifying companies roughly doubles over the period, so early and recent readings rest on different counts. Readings are lower in January, April, July and October, when insiders are usually barred from trading around earnings. The underlying filings are published in quarterly batches, so the latest reading trails the calendar by one to three months. Any change to this methodology will be recorded on this page.
+
+### Cornerstone Share Count Breadth
+Among US companies above $2bn, the share that cut their share count by 2% or more over the last year minus the share that raised it by 2% or more: buybacks net of issuance, counted by company.
+
+Each month, for every US domestic common stock above $2bn in market value at the previous month-end, the share count in its latest filed accounts is compared with the count twelve months earlier, using only figures already filed at that date and no older than 200 days. Companies with a stock split in between are left out. The index is the share of companies whose count fell by 2% or more minus the share whose count rose by 2% or more, in percentage points (the number of companies at the latest reading). Share counts come from quarterly filings, so the index reflects decisions taken one to two quarters earlier. History begins in January 2001, when about 580 companies qualified, against about 1,570 today. Any change to this methodology will be recorded on this page.
+
+### Cornerstone Factor Monitor
+Returns of the market, size, value, profitability, investment and momentum factors since July 1963: the last twelve months against history, distance from peak, and every calendar year. For factors current to the last close, see Cornerstone Daily Factors.
+
+
+
+### Cornerstone Daily Factors
+Cornerstone Lab's own factors for the 3,000 largest US stocks, updated daily: market, size, value, momentum, quality and low volatility, against their history since 2009. The Factor Monitor shows the classic Kenneth R. French factors since 1963, published with a lag of one to two months.
+
+Built by Cornerstone Lab for the 3,000 largest US common stocks priced at $5 or more, using only information available at each date, delisted companies included. Each factor holds the top fifth of stocks on one characteristic and is short the bottom fifth, with value weights capped at the 80th percentile of market value, rebalanced monthly. Value ranks book to price and cash profit to enterprise value; momentum the return from twelve months to one month ago; quality gross profit to assets, return on equity and low debt; low volatility the last year's daily volatility. Market is the capitalisation-weighted universe over three-month Treasury bills. The construction differs from the Kenneth R. French factors on the Factor Monitor; the two are shown separately and never combined. The latest month is the month to date; the latest 12-month figure is the true trailing twelve months to the last close. The factors are not adjusted for market exposure: low volatility, for example, is short high-beta stocks and tends to fall when the market rises. Updated: daily, when the data updates.
+
+### Cornerstone Dollar Effect
+For an investor in euros holding US large caps without a currency hedge: how many percentage points the dollar added to, or took from, the last twelve months' return.
+
+S&P 500 members are fixed and weighted by market value at the start of each twelve-month window. Their total return in dollars is converted to euros with the ECB euro reference rate at the start and end of the window. The index is the euro return minus the dollar return, in percentage points (the number of companies at the latest reading). Unhedged; a hedged investor would instead have earned or paid roughly the difference between euro and dollar short-term interest rates. Members that stop trading during the window, for example after a takeover, are left out. The current reading runs from the month-end twelve months earlier to the latest trading day, a shorter period than twelve full months. History begins with the window ending January 2000. Any change to this methodology will be recorded on this page.
