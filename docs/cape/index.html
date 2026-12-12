@@ -1,0 +1,136 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cornerstone CAPE: S&amp;P 500 price against ten years of inflation-adjusted profit | Cornerstone Monitor</title><meta name="description" content="S&amp;P 500 price against ten years of inflation-adjusted profit. Latest reading 37.45 (10 December 2026), percentile 92.11 of its history since December 2007. The cyclically adjusted price to earnings ratio of the S&amp;P 500, built from its actual members: combined market value over the average of each me"><link rel="canonical" href="https://monitor.cstone-lab.com/cape/"><meta property="og:type" content="website"><meta property="og:site_name" content="Cornerstone Monitor"><meta property="og:title" content="Cornerstone CAPE: S&amp;P 500 price against ten years of inflation-adjusted profit | Cornerstone Monitor"><meta property="og:description" content="S&amp;P 500 price against ten years of inflation-adjusted profit. Latest reading 37.45 (10 December 2026), percentile 92.11 of its history since December 2007. The cyclically adjusted price to earnings ratio of the S&amp;P 500, built from its actual members: combined market value over the average of each me"><meta property="og:url" content="https://monitor.cstone-lab.com/cape/"><meta property="og:image" content="https://monitor.cstone-lab.com/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><link rel="icon" type="image/png" href="../logo.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Cornerstone CAPE", "description": "S&P 500 price against ten years of inflation-adjusted profit. The cyclically adjusted price to earnings ratio of the S&P 500, built from its actual members: combined market value over the average of each member's last ten years of profit after inflation. At each month-end, S&P 500 members (point in time) are valued at their market capitalisation. Each member's last ten annual net incomes to common shareholders filed by that date are restated to the month's prices with US consumer prices (CPI-U) and averaged; companies with five to nine annual reports are included with the years available. The index is combined market value over combined ten-year average real profit (488 companies at the latest reading, about 99% of members' market value). History begins in December 2007, so every percentile on this page refers to the period since then, which leaves out most earlier valuation cycles. Robert Shiller's long-run CAPE uses different earnings data; the two are not combined into one series. Any change to this methodology will be recorded on this page.", "url": "https://monitor.cstone-lab.com/cape/", "creator": {"@type": "Organization", "name": "Cornerstone Lab", "url": "https://cstone-lab.com/"}, "publisher": {"@type": "Organization", "name": "Cornerstone Lab", "url": "https://cstone-lab.com/"}, "isAccessibleForFree": true, "inLanguage": "en", "temporalCoverage": "2007-12-31/2026-12-10", "dateModified": "2026-12-10", "spatialCoverage": "United States", "variableMeasured": "Cornerstone CAPE", "keywords": ["US equities", "S&P 500", "CAPE", "Cornerstone Lab"]}</script><link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet"><style>
+:root{--bg:#0B0F14;--txt:#F2F4F7;--grid:#2A313C;--sec:#8A94A6;--acc:#C2A55E;--card:#10151C;--up:#3FB950;--dn:#F85149}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+.wrap{max-width:1000px;margin:0 auto;padding:28px 24px 64px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--grid);padding-bottom:18px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:.04em;color:var(--txt);text-decoration:none} .brand img{width:30px;height:30px}
+.crumb{color:var(--sec);font-size:14px} .crumb a{color:var(--sec)}
+@media(max-width:560px){header .crumb{display:none} h1{font-size:28px!important}}
+.tag{color:var(--acc);font-weight:600;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin:40px 0 6px}
+h1{font-size:36px;line-height:1.15;margin:0 0 10px} h2{font-size:20px;margin:44px 0 12px}
+.lead{color:var(--sec);font-size:17px;max-width:740px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin:28px 0}
+.k{border:1px solid var(--grid);border-radius:8px;padding:16px;background:var(--card)} .k .v{font-size:28px;font-weight:700} .k .l{color:var(--sec);font-size:13px}
+.acc{color:var(--acc)} .up{color:var(--up)} .dn{color:var(--dn)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin-top:28px}
+.card{display:block;border:1px solid var(--grid);border-radius:10px;padding:20px;background:var(--card);color:var(--txt);text-decoration:none;transition:border-color .15s}
+.card:hover{border-color:var(--acc)} .card .n{font-weight:700;font-size:18px} .card .w{color:var(--sec);font-size:14px;margin:4px 0 14px}
+.card .row{display:flex;align-items:flex-end;justify-content:space-between;gap:12px} .card .val{font-size:32px;font-weight:700;color:var(--acc)} .card .d{color:var(--sec);font-size:13px}
+.card .more{margin-top:12px;font-size:13px;color:var(--acc)} .card.soon{opacity:.55}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 10px} .btns button{background:transparent;border:1px solid var(--grid);color:var(--sec);border-radius:6px;padding:5px 12px;font:inherit;font-size:13px;cursor:pointer}
+.btns button.on{border-color:var(--acc);color:var(--txt)}
+.chart{position:relative} .chart svg{width:100%;height:auto;display:block} .card svg{display:block} .g{stroke:var(--grid);stroke-width:1} .z{stroke:var(--sec);stroke-width:1}
+.ax{fill:var(--sec);font-size:12px;font-family:Inter,sans-serif}
+.line{fill:none;stroke:var(--acc);stroke-width:2.2} .avg{stroke:var(--sec);stroke-dasharray:4 4} .cross{stroke:var(--sec);stroke-width:1}
+.legend{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;color:var(--sec);font-size:13px;margin:4px 0 8px} .legend span{display:flex;align-items:center;gap:8px}
+.sw{display:inline-block;width:22px;height:0;border-top:2.4px solid var(--acc)} .sw.d{border-top:1.5px dashed var(--sec)} .sw.b{height:10px;border:0;background:rgba(194,165,94,.18)}
+.tip{position:absolute;pointer-events:none;background:#161C25;border:1px solid var(--grid);border-radius:6px;padding:6px 10px;font-size:13px;display:none;white-space:nowrap}
+.tw{overflow-x:auto} table{width:100%;border-collapse:collapse;font-size:15px} th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--grid);white-space:nowrap}
+th{color:var(--sec);font-weight:600;font-size:13px} td:nth-child(n+2),th:nth-child(n+2){text-align:right}
+td .s{display:block;color:var(--sec);font-size:12px;white-space:normal;min-width:150px}
+.heat td{font-size:13px;padding:6px 8px;text-align:right} .heat td:first-child{text-align:left;color:var(--sec)} .heat tr.old{display:none} .heat.all tr.old{display:table-row}
+.wk .v{font-size:23px} .dl{background:transparent;border:1px solid var(--grid);color:var(--sec);border-radius:6px;padding:5px 12px;font:inherit;font-size:13px;cursor:pointer;margin-left:auto} .dl:hover{border-color:var(--acc);color:var(--txt)}
+.read{border-left:3px solid var(--acc);padding:4px 0 4px 16px;margin:22px 0 6px;font-size:17px;max-width:780px}
+.note{color:var(--sec);font-size:14px;max-width:780px} footer{margin-top:56px;border-top:1px solid var(--grid);padding-top:18px;color:var(--sec);font-size:13px}
+a{color:var(--acc)}
+.strip td,.strip th{white-space:normal} .strip td:first-child a{color:var(--txt);text-decoration:none;font-weight:600} .strip td:first-child a:hover{color:var(--acc)}
+.strip .sub{display:block;color:var(--sec);font-size:12px;font-weight:400}
+.pbar{position:relative;height:8px;min-width:110px;border-radius:4px;background:linear-gradient(90deg,rgba(138,148,166,.35) 0 10%,rgba(138,148,166,.12) 10% 90%,rgba(138,148,166,.35) 90% 100%)}
+.pbar i{position:absolute;top:-4px;width:4px;height:16px;border-radius:2px;background:var(--acc);transform:translateX(-2px)}
+.flag{display:inline-block;margin-left:6px;font-size:11px;color:var(--acc);border:1px solid var(--acc);border-radius:4px;padding:0 5px;white-space:nowrap}
+@media(max-width:560px){.strip .hm{display:none} .strip{font-size:13px} .strip td,.strip th{padding:8px 4px} .strip .sub{font-size:11px} .pbar{min-width:52px} .flag{font-size:10px;margin-left:0;white-space:normal}}
+</style></head>
+<body><div class="wrap"><header><a class="brand" href="../"><img src="../logo.png" alt="">CORNERSTONE MONITOR</a>
+<div class="crumb">Cornerstone Lab · systematic equity research</div></header><div class="crumb" style="margin-top:22px"><a href="../">Monitor</a> / Cornerstone CAPE</div>
+<div class="tag">Cornerstone CAPE</div><h1>S&amp;P 500 price against ten years of inflation-adjusted profit</h1><p class="lead">The cyclically adjusted price to earnings ratio of the S&amp;P 500, built from its actual members: combined market value over the average of each member&#x27;s last ten years of profit after inflation.</p>
+<p class="read">At 37.45, CAPE is higher than 92.11% of all readings since December 2007. It is 3.41 points below the series high of 40.87, set in August 2026. Eight in ten readings fall between 20.64 and 36.57; today is above that range.</p>
+<div class="kpis"><div class="k"><div class="v acc">37.45</div><div class="l">Latest reading, 10 December 2026 (-1.59 pts since previous)</div></div></div>
+<div class="cw"><div class="btns range"><button data-y="3">3Y</button><button data-y="10">10Y</button><button data-y="0" class="on">Since 2007</button></div>
+<div class="kpis wk" style="margin-top:12px"></div>
+<div class="legend"><span><i class="sw"></i>Cornerstone CAPE</span><span><i class="sw d"></i>Average since 2007 26.86</span><span><i class="sw b"></i>Normal range, 10th to 90th percentile</span><button class="dl">Download chart</button></div>
+<div class="chart" id="c1"><div class="svgwrap"></div><div class="tip"></div></div></div>
+
+<h2>Previous instances</h2><p class="note">Every earlier stretch of readings at or above today's 37.45, most recent first (4 since December 2007). Today's stretch, which began on 30 April 2026, is not counted. A description of the record, not a forecast.</p>
+<div class="tw"><table><thead><tr><th>From</th><th>To</th><th>Readings</th><th>Highest reading</th></tr></thead><tbody><tr><td>29 August 2025</td><td>27 February 2026</td><td>6</td><td>39.91 <span class="s" style="min-width:0">30 January 2026</span></td></tr><tr><td>31 December 2021</td><td>31 December 2021</td><td>1</td><td>38.23 <span class="s" style="min-width:0">31 December 2021</span></td></tr><tr><td>29 October 2021</td><td>29 October 2021</td><td>1</td><td>37.67 <span class="s" style="min-width:0">29 October 2021</span></td></tr><tr><td>31 August 2021</td><td>31 August 2021</td><td>1</td><td>37.79 <span class="s" style="min-width:0">31 August 2021</span></td></tr></tbody></table></div>
+<h2>Methodology</h2><p class="note">At each month-end, S&amp;P 500 members (point in time) are valued at their market capitalisation. Each member&#x27;s last ten annual net incomes to common shareholders filed by that date are restated to the month&#x27;s prices with US consumer prices (CPI-U) and averaged; companies with five to nine annual reports are included with the years available. The index is combined market value over combined ten-year average real profit (488 companies at the latest reading, about 99% of members&#x27; market value). History begins in December 2007, so every percentile on this page refers to the period since then, which leaves out most earlier valuation cycles. Robert Shiller&#x27;s long-run CAPE uses different earnings data; the two are not combined into one series. Any change to this methodology will be recorded on this page.</p>
+<p class="note">Updated: Monthly, with the current month refreshed when the data updates.</p>
+<h2>Citation</h2><p class="note">Free to cite with attribution: "Cornerstone CAPE, Cornerstone Lab". Data as of 10 December 2026.</p>
+
+<script>
+function cmChart(el, D){
+  const L=48,R=12,T=16,B=32, M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  const tip=el.querySelector('.tip'); let cur=0;
+  function nice(span){const raw=span/5, mag=Math.pow(10,Math.floor(Math.log10(raw)));
+    for(const k of [1,2,2.5,5,10]) if(k*mag>=raw) return k*mag; return 10*mag;}
+  function fmtD(t){const d=new Date(t); return D.monthly?`${M[d.getUTCMonth()]} ${d.getUTCFullYear()}`:`${d.getUTCDate()} ${M[d.getUTCMonth()]} ${d.getUTCFullYear()}`;}
+  function kpis(ts,vs,years){const box=el.parentNode.querySelector('.wk'); if(!box) return;
+    const n=vs.length, last=vs[n-1], u=D.unit; let iH=0,iL=0; vs.forEach((v,i)=>{if(v>vs[iH])iH=i; if(v<vs[iL])iL=i;});
+    const avg=vs.reduce((a,b)=>a+b,0)/n, rank=vs.filter(v=>v<last).length/(n)*100, ch=last-vs[0];
+    const win=years?(years==1?'last year':`last ${years} years`):'full history';
+    const first=D.names?`<div class="k"><div class="v acc">${last>=0?'+':''}${last.toFixed(2)}${u}</div><div class="l">${D.names[D.key]}, 12 months to ${fmtD(ts[n-1])}</div></div>`
+      :`<div class="k"><div class="v">${ch>=0?'+':''}${ch.toFixed(2)} pts</div><div class="l">Change since ${fmtD(ts[0])}</div></div>`;
+    box.innerHTML=first+
+      `<div class="k"><div class="v">${avg.toFixed(2)}${u}</div><div class="l">Average, ${win}</div></div>`+
+      `<div class="k"><div class="v">${vs[iL].toFixed(2)} to ${vs[iH].toFixed(2)}${u}</div><div class="l">Low ${fmtD(ts[iL])}, high ${fmtD(ts[iH])}</div></div>`+
+      `<div class="k"><div class="v">${rank.toFixed(2)}</div><div class="l">Percentile of the latest reading within the ${win}</div></div>`;
+    const wl=el.parentNode.querySelector('.wlabel'); if(wl) wl.textContent=win;}
+  function exportPNG(){const svg=el.querySelector('svg'); if(!svg) return; const vb=svg.viewBox.baseVal, W=vb.width, H=vb.height;
+    const css=`.g{stroke:#2A313C;stroke-width:1}.z{stroke:#8A94A6;stroke-width:1}.ax{fill:#8A94A6;font-size:12px;font-family:Inter,Helvetica,Arial,sans-serif}.line{fill:none;stroke:#C2A55E;stroke-width:2.2}.avg{stroke:#8A94A6;stroke-dasharray:4 4}.cross,.cd,.hit{display:none}`;
+    const inner=svg.innerHTML, P=24, TH=78, FH=40, TW=W+2*P, TT=H+TH+FH;
+    const items=(D.legend||[]).map(it=>({...it,label:it.label.replace('{name}',D.names?D.names[D.key]:'')}));
+    const title=D.names?`${D.fname||'Cornerstone Factor Monitor'} · ${D.names[D.key]}`:(D.title||''); const esc=x=>x.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+    const out=`<svg xmlns="http://www.w3.org/2000/svg" width="${TW}" height="${TT}" viewBox="0 0 ${TW} ${TT}"><style>${css}</style><rect width="100%" height="100%" fill="#0B0F14"/>`+
+      `<text x="${P}" y="34" fill="#F2F4F7" font-family="Inter,Helvetica,Arial,sans-serif" font-size="20" font-weight="700">${esc(title)}</text>`+
+      (()=>{let x=P,o='';for(const it of items){const sw=it.t==='line'?`<line x1="${x}" x2="${x+22}" y1="56" y2="56" stroke="#C2A55E" stroke-width="2.4"/>`:it.t==='dash'?`<line x1="${x}" x2="${x+22}" y1="56" y2="56" stroke="#8A94A6" stroke-width="1.5" stroke-dasharray="4 4"/>`:`<rect x="${x}" y="51" width="22" height="10" fill="#C2A55E" fill-opacity="0.18"/>`;
+        o+=sw+`<text x="${x+30}" y="60" fill="#8A94A6" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13">${esc(it.label)}</text>`; x+=30+it.label.length*7.2+26;} return o;})()+
+      `<g transform="translate(${P},${TH})">${inner}</g>`+
+      `<text x="${P}" y="${TT-14}" fill="#8A94A6" font-family="Inter,Helvetica,Arial,sans-serif" font-size="12">Cornerstone Lab · monitor.cstone-lab.com · data as of ${esc(D.asof||'')}. Research and education only.</text></svg>`;
+    const img=new Image(); img.onload=()=>{const c=document.createElement('canvas'); c.width=TW*2; c.height=TT*2; const x=c.getContext('2d'); x.scale(2,2); x.drawImage(img,0,0);
+      c.toBlob(b=>{const a=document.createElement('a'); a.href=URL.createObjectURL(b); a.download=(D.file||'cornerstone-chart')+'.png'; a.click(); setTimeout(()=>URL.revokeObjectURL(a.href),2000);});};
+    img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(out);}
+  const dl=el.parentNode.querySelector('.dl'); if(dl) dl.addEventListener('click',exportPNG);
+  function draw(years){ cur=years; const W=Math.max(300,el.clientWidth), H=W<600?Math.round(W*0.72):380;
+    const all=D.t.map(t=>new Date(t+'T00:00:00Z').getTime()), V=D.s[D.key], end=all[all.length-1];
+    const start=years? end-years*365.25*864e5 : all[0];
+    const idx=all.map((t,i)=>i).filter(i=>all[i]>=start&&V[i]!==null);
+    const ts=idx.map(i=>all[i]), vs=idx.map(i=>V[i]);
+    const x0=ts[0],x1=ts[ts.length-1]; const hasB=D.base!==null;
+    const band=D.band?D.band[D.key]:null;
+    let mn=Math.min(...vs,hasB?D.base:Infinity,band?band[0]:Infinity), mx=Math.max(...vs,hasB?D.base:-Infinity,band?band[1]:-Infinity);
+    const step=nice(mx-mn), dec=step>=1?0:(step>=0.5?1:2);
+    let lo=Math.floor(mn/step)*step; if(mn-lo<step*0.25) lo-=step; if(mn>=0&&lo<0) lo=0;
+    let hi=Math.ceil(mx/step)*step; if(hi-mx<step*0.25) hi+=step;
+    const X=t=>L+(t-x0)/(x1-x0)*(W-L-R), Y=v=>T+(1-(v-lo)/(hi-lo))*(H-T-B);
+    let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="History">`;
+    for(let v=lo;v<=hi+1e-9;v+=step){const vv=Math.abs(v)<1e-9?0:v; s+=`<line x1="${L}" x2="${W-R}" y1="${Y(vv)}" y2="${Y(vv)}" class="${vv===0&&lo<0?'z':'g'}"/><text x="${L-8}" y="${Y(vv)+4}" class="ax" text-anchor="end">${vv.toFixed(dec)}${D.unit}</text>`;}
+    const spanY=(x1-x0)/(365.25*864e5);
+    if(spanY>2.5){const y0=new Date(x0).getUTCFullYear(),y1=new Date(x1).getUTCFullYear();
+      const every=[1,2,5,10,20].find(k=>(W-L-R)/(spanY/k)>=56)||20;
+      let lastx=-1e9; for(let y=y0;y<=y1;y++){if(y%every) continue; const t=Date.UTC(y,0,1); if(t<x0) continue; const xx=X(t); if(xx-lastx<56||xx>W-R-20||xx<L+16) continue; s+=`<text x="${xx}" y="${H-12}" class="ax" text-anchor="middle">${y}</text>`; lastx=xx;}}
+    else {let lastx=-1e9; for(let i=1;i<ts.length;i++){const d=new Date(ts[i]),p=new Date(ts[i-1]); if(d.getUTCMonth()!=p.getUTCMonth()&&d.getUTCMonth()%3==0){const xx=X(ts[i]); if(xx-lastx>64&&xx<W-R-24){s+=`<text x="${xx}" y="${H-12}" class="ax" text-anchor="middle">${M[d.getUTCMonth()]} ${String(d.getUTCFullYear()).slice(2)}</text>`; lastx=xx;}}}}
+    if(band) s+=`<rect x="${L}" y="${Y(band[1])}" width="${W-L-R}" height="${Y(band[0])-Y(band[1])}" fill="#C2A55E" fill-opacity="0.08"/>`;
+    if(hasB&&D.base>=lo&&D.base<=hi&&!(D.base===0&&lo<0)) s+=`<line x1="${L}" x2="${W-R}" y1="${Y(D.base)}" y2="${Y(D.base)}" class="avg"/>`;
+    s+=`<polyline class="line" points="${ts.map((t,i)=>X(t).toFixed(1)+','+Y(vs[i]).toFixed(1)).join(' ')}"/>`;
+    s+=`<line class="cross cx" y1="${T}" y2="${H-B}" style="display:none"/><circle class="cd" r="4.5" fill="#F2F4F7" style="display:none"/>`;
+    s+=`<rect x="${L}" y="${T}" width="${W-L-R}" height="${H-T-B}" fill="transparent" class="hit"/></svg>`;
+    el.querySelector('.svgwrap').innerHTML=s; kpis(ts,vs,years);
+    const svg=el.querySelector('svg'), hit=svg.querySelector('.hit'), cx=svg.querySelector('.cx'), cd=svg.querySelector('.cd');
+    function move(ev){const r=svg.getBoundingClientRect(); const px=(ev.touches?ev.touches[0].clientX:ev.clientX)-r.left; const sx=px*W/r.width;
+      const t=x0+(sx-L)/(W-L-R)*(x1-x0); let k=0,b=Infinity; ts.forEach((u,i)=>{const dd=Math.abs(u-t); if(dd<b){b=dd;k=i;}});
+      const xx=X(ts[k]), yy=Y(vs[k]); cx.setAttribute('x1',xx);cx.setAttribute('x2',xx);cx.style.display='';cd.setAttribute('cx',xx);cd.setAttribute('cy',yy);cd.style.display='';
+      const d=new Date(ts[k]); const ds=D.monthly?`${M[d.getUTCMonth()]} ${d.getUTCFullYear()}`:`${d.getUTCDate()} ${M[d.getUTCMonth()]} ${d.getUTCFullYear()}`;
+      tip.innerHTML=`<b>${vs[k].toFixed(2)}${D.unit}</b> · ${ds}`;
+      tip.style.display='block'; const left=xx*r.width/W; tip.style.left=Math.min(Math.max(left-70,0),r.width-170)+'px'; tip.style.top=Math.max(yy*r.height/H-46,0)+'px';}
+    function out(){cx.style.display='none';cd.style.display='none';tip.style.display='none';}
+    hit.addEventListener('mousemove',move); hit.addEventListener('touchmove',move,{passive:true}); hit.addEventListener('mouseleave',out); hit.addEventListener('touchend',out);
+  }
+  el.parentNode.querySelectorAll('.btns.range button').forEach(b=>b.addEventListener('click',()=>{b.parentNode.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');draw(+b.dataset.y);}));
+  el.parentNode.querySelectorAll('.btns.series button').forEach(b=>b.addEventListener('click',()=>{b.parentNode.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');D.key=b.dataset.k;
+    const lg=el.parentNode.querySelector('.lname'); if(lg) lg.textContent=b.dataset.n; draw(cur);}));
+  draw(0); let rt; window.addEventListener('resize',()=>{clearTimeout(rt); rt=setTimeout(()=>draw(cur),150);});
+}
+</script><script>cmChart(document.getElementById('c1'),{"t": ["2007-12-31", "2008-01-31", "2008-02-29", "2008-03-31", "2008-04-30", "2008-05-30", "2008-06-30", "2008-07-31", "2008-08-29", "2008-09-30", "2008-10-31", "2008-11-28", "2008-12-31", "2009-01-30", "2009-02-27", "2009-03-31", "2009-04-30", "2009-05-29", "2009-06-30", "2009-07-31", "2009-08-31", "2009-09-30", "2009-10-30", "2009-11-30", "2009-12-31", "2010-01-29", "2010-02-26", "2010-03-31", "2010-04-30", "2010-05-28", "2010-06-30", "2010-07-30", "2010-08-31", "2010-09-30", "2010-10-29", "2010-11-30", "2010-12-31", "2011-01-31", "2011-02-28", "2011-03-31", "2011-04-29", "2011-05-31", "2011-06-30", "2011-07-29", "2011-08-31", "2011-09-30", "2011-10-31", "2011-11-30", "2011-12-30", "2012-01-31", "2012-02-29", "2012-03-30", "2012-04-30", "2012-05-31", "2012-06-29", "2012-07-31", "2012-08-31", "2012-09-28", "2012-10-31", "2012-11-30", "2012-12-31", "2013-01-31", "2013-02-28", "2013-03-28", "2013-04-30", "2013-05-31", "2013-06-28", "2013-07-31", "2013-08-30", "2013-09-30", "2013-10-31", "2013-11-29", "2013-12-31", "2014-01-31", "2014-02-28", "2014-03-31", "2014-04-30", "2014-05-30", "2014-06-30", "2014-07-31", "2014-08-29", "2014-09-30", "2014-10-31", "2014-11-28", "2014-12-31", "2015-01-30", "2015-02-27", "2015-03-31", "2015-04-30", "2015-05-29", "2015-06-30", "2015-07-31", "2015-08-31", "2015-09-30", "2015-10-30", "2015-11-30", "2015-12-31", "2016-01-29", "2016-02-29", "2016-03-31", "2016-04-29", "2016-05-31", "2016-06-30", "2016-07-29", "2016-08-31", "2016-09-30", "2016-10-31", "2016-11-30", "2016-12-30", "2017-01-31", "2017-02-28", "2017-03-31", "2017-04-28", "2017-05-31", "2017-06-30", "2017-07-31", "2017-08-31", "2017-09-29", "2017-10-31", "2017-11-30", "2017-12-29", "2018-01-31", "2018-02-28", "2018-03-29", "2018-04-30", "2018-05-31", "2018-06-29", "2018-07-31", "2018-08-31", "2018-09-28", "2018-10-31", "2018-11-30", "2018-12-31", "2019-01-31", "2019-02-28", "2019-03-29", "2019-04-30", "2019-05-31", "2019-06-28", "2019-07-31", "2019-08-30", "2019-09-30", "2019-10-31", "2019-11-29", "2019-12-31", "2020-01-31", "2020-02-28", "2020-03-31", "2020-04-30", "2020-05-29", "2020-06-30", "2020-07-31", "2020-08-31", "2020-09-30", "2020-10-30", "2020-11-30", "2020-12-31", "2021-01-29", "2021-02-26", "2021-03-31", "2021-04-30", "2021-05-28", "2021-06-30", "2021-07-30", "2021-08-31", "2021-09-30", "2021-10-29", "2021-11-30", "2021-12-31", "2022-01-31", "2022-02-28", "2022-03-31", "2022-04-29", "2022-05-31", "2022-06-30", "2022-07-29", "2022-08-31", "2022-09-30", "2022-10-31", "2022-11-30", "2022-12-30", "2023-01-31", "2023-02-28", "2023-03-31", "2023-04-28", "2023-05-31", "2023-06-30", "2023-07-31", "2023-08-31", "2023-09-29", "2023-10-31", "2023-11-30", "2023-12-29", "2024-01-31", "2024-02-29", "2024-03-28", "2024-04-30", "2024-05-31", "2024-06-28", "2024-07-31", "2024-08-30", "2024-09-30", "2024-10-31", "2024-11-29", "2024-12-31", "2025-01-31", "2025-02-28", "2025-03-31", "2025-04-30", "2025-05-30", "2025-06-30", "2025-07-31", "2025-08-29", "2025-09-30", "2025-11-28", "2025-12-31", "2026-01-30", "2026-02-27", "2026-03-31", "2026-04-30", "2026-05-29", "2026-06-30", "2026-07-31", "2026-08-31", "2026-09-30", "2026-10-30", "2026-11-30", "2026-12-10"], "s": {"v": [28.0047, 26.1674, 24.2543, 23.7227, 24.6666, 24.7523, 22.5382, 22.0987, 22.3013, 20.6828, 17.4208, 16.4137, 16.8166, 15.4089, 13.8489, 15.5537, 16.9968, 17.8601, 17.5143, 18.7599, 19.6001, 20.222, 19.738, 20.9914, 21.2895, 20.4257, 21.1532, 22.3922, 22.7016, 20.9116, 19.7407, 20.9383, 19.8635, 21.5325, 22.1411, 21.9878, 23.3778, 23.76, 23.7181, 23.1659, 23.6665, 23.2457, 22.7584, 22.125, 20.4687, 18.9053, 20.8011, 20.4819, 20.6022, 21.3989, 20.7734, 21.4066, 21.1856, 19.8388, 20.6296, 20.818, 21.0044, 21.3863, 20.7174, 20.6387, 20.7854, 21.6409, 20.3025, 20.9761, 21.4403, 21.8848, 21.464, 22.1973, 21.3247, 22.0373, 22.8552, 23.345, 23.8199, 22.851, 22.8797, 22.9776, 22.9843, 23.3502, 23.7205, 23.2494, 24.0569, 23.7105, 24.0387, 24.5996, 24.5737, 23.9283, 24.3847, 23.8552, 24.01, 24.1986, 23.5871, 23.9364, 22.462, 22.0292, 23.5417, 23.4061, 22.9901, 21.838, 21.6924, 23.0581, 23.0077, 23.2251, 23.1665, 23.9273, 23.8503, 23.8019, 23.086, 23.8361, 24.2585, 24.5505, 25.8917, 25.962, 26.1454, 26.4355, 26.5509, 27.0653, 26.9233, 27.3481, 27.878, 28.4563, 28.6737, 30.1319, 28.5812, 27.7142, 27.4724, 27.8907, 28.2822, 29.2473, 30.074, 30.1375, 27.8844, 28.0958, 25.4186, 27.3667, 26.3113, 26.6262, 27.5087, 25.6593, 27.3878, 27.6604, 27.0449, 27.458, 27.7147, 28.4387, 29.2458, 29.033, 25.3716, 22.2781, 25.2515, 26.4544, 26.8674, 28.14, 30.0871, 28.8412, 27.8786, 30.8492, 32.5235, 32.0083, 33.2713, 34.4533, 36.0269, 35.9956, 36.4554, 36.8851, 37.7939, 35.871, 37.6716, 36.8579, 38.2267, 35.9677, 32.8845, 33.5843, 30.446, 30.1391, 27.287, 29.6067, 28.2401, 25.5269, 27.2522, 28.4882, 26.6958, 28.1831, 26.6489, 27.5095, 27.8093, 27.8354, 29.6814, 30.4159, 29.7065, 28.1841, 27.4601, 29.661, 31.1241, 31.3188, 32.0117, 32.8836, 31.4236, 32.8667, 34.1583, 34.2946, 35.0361, 35.6965, 35.247, 37.0394, 36.0711, 36.7411, 35.1537, 33.1561, 32.8392, 34.8459, 36.4907, 36.9789, 37.5032, 39.016, 39.6773, 39.6206, 39.9099, 37.6456, 35.4405, 38.8226, 40.5264, 40.3004, 40.0774, 40.8659, 40.4789, 39.785, 39.0468, 37.4536]}, "key": "v", "base": 26.8575, "unit": "", "monthly": false, "band": {"v": [20.636, 36.5658]}, "title": "Cornerstone CAPE", "asof": "10 December 2026", "file": "cape-2026-12-10", "legend": [{"t": "line", "label": "Cornerstone CAPE"}, {"t": "dash", "label": "Average since 2007 26.86"}, {"t": "band", "label": "Normal range, 10th to 90th percentile"}]});</script>
+<footer>Cornerstone Lab analysis. Research and education only. Not investment advice and not an offer of any financial product.<br>
+<a href="https://www.instagram.com/cstone_lab/">Instagram</a> · <a href="https://cstone-lab.com/">cstone-lab.com</a></footer></div></body></html>
