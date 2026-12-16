@@ -6,25 +6,26 @@ Publisher: Cornerstone Lab (https://cstone-lab.com/). LinkedIn: https://www.link
 
 
 ## Valuation
-- [Cornerstone CAPE](https://monitor.cstone-lab.com/cape/): S&P 500 price against ten years of inflation-adjusted profit. Latest: 37.45 (10 Dec 2026), percentile 92.11 of its own history since 2007.
-- [Cornerstone Price vs Profit](https://monitor.cstone-lab.com/price-profit/): Are investors paying more or less for each dollar of S&P 500 profit than a year ago. Latest: -23.48% (11 Dec 2026), percentile 14.91 of its own history since 2000.
+- [Cornerstone CAPE](https://monitor.cstone-lab.com/cape/): S&P 500 price against ten years of inflation-adjusted profit. Latest: 37.11 (14 Dec 2026), percentile 92.11 of its own history since 2007.
+- [Cornerstone Price vs Profit](https://monitor.cstone-lab.com/price-profit/): Are investors paying more or less for each dollar of S&P 500 profit than a year ago. Latest: -25.32% (15 Dec 2026), percentile 13.66 of its own history since 2000.
 
 ## Market structure
-- [Cornerstone Concentration Index](https://monitor.cstone-lab.com/concentration/): Share of S&P 500 market value in the ten largest companies. Latest: 38.12% (11 Dec 2026), percentile 94.66 of its own history since 1998.
-- [Cornerstone Leadership Index](https://monitor.cstone-lab.com/leadership/): How much of the S&P 500's move came from just ten companies. Latest: 51.01% (11 Dec 2026), percentile 97.60 of its own history since 1999.
-- [Cornerstone Correlation Index](https://monitor.cstone-lab.com/correlation/): How closely the 500 largest US stocks move together. Latest: 21.10% (11 Dec 2026), percentile 32.63 of its own history since 1999.
+- [Cornerstone Concentration Index](https://monitor.cstone-lab.com/concentration/): Share of S&P 500 market value in the ten largest companies. Latest: 38.03% (15 Dec 2026), percentile 94.36 of its own history since 1998.
+- [Cornerstone Leadership Index](https://monitor.cstone-lab.com/leadership/): How much of the S&P 500's move came from just ten companies. Latest: 53.28% (15 Dec 2026), percentile 98.80 of its own history since 1999.
+- [Cornerstone Correlation Index](https://monitor.cstone-lab.com/correlation/): How closely the 500 largest US stocks move together. Latest: 21.35% (15 Dec 2026), percentile 33.23 of its own history since 1999.
 
 ## Positioning and company behaviour
-- [Cornerstone Crowding Index](https://monitor.cstone-lab.com/crowding/): Median short interest across US common stocks above $2bn. Latest: 4.88% (13 Nov 2026), percentile 97.18 of its own history since 2018.
+- [Cornerstone Crowding Index](https://monitor.cstone-lab.com/crowding/): Median short interest across US common stocks above $2bn. Latest: 4.96% (30 Nov 2026), percentile 97.20 of its own history since 2018.
 - [Cornerstone Insider Buying Breadth](https://monitor.cstone-lab.com/insider-breadth/): Share of US companies whose insiders bought their own shares on the open market. Latest: 11.62% (Sep 2026), percentile 30.85 of its own history since 2010.
-- [Cornerstone Share Count Breadth](https://monitor.cstone-lab.com/share-count-breadth/): Share of US companies shrinking their share count, net of those growing it. Latest: 10.50 pts (11 Dec 2026), percentile 89.42 of its own history since 2001.
+- [Cornerstone Share Count Breadth](https://monitor.cstone-lab.com/share-count-breadth/): Share of US companies shrinking their share count, net of those growing it. Latest: 10.51 pts (15 Dec 2026), percentile 89.42 of its own history since 2001.
+- [Cornerstone Reinvestment Rate](https://monitor.cstone-lab.com/reinvestment/): How much of their operating cash flow the ten largest US companies spend on capital projects. Latest: 61.75% (15 Dec 2026), percentile 99.68 of its own history since 2001.
 
 ## Factors
-- [Cornerstone Factor Monitor](https://monitor.cstone-lab.com/factors/): Factor furthest from its usual level: Profitability, 12 months to Sep 2026. Latest: -15.70% (Sep 2026), percentile 2.54 of its own history since 1963.
-- [Cornerstone Daily Factors](https://monitor.cstone-lab.com/daily-factors/): Factor furthest from its usual level: Market, 12 months to 10 December 2026. Latest: -0.74% (10 Dec 2026), percentile 13.17 of its own history since 2009.
+- [Cornerstone Factor Monitor](https://monitor.cstone-lab.com/factors/): Factor furthest from its usual level: Profitability, 12 months to Oct 2026. Latest: -9.04% (Oct 2026), percentile 6.94 of its own history since 1963.
+- [Cornerstone Daily Factors](https://monitor.cstone-lab.com/daily-factors/): Factor furthest from its usual level: Quality, 12 months to 14 December 2026. Latest: +13.76% (14 Dec 2026), percentile 91.22 of its own history since 2009.
 
 ## Currency
-- [Cornerstone Dollar Effect](https://monitor.cstone-lab.com/dollar-effect/): What the dollar did to a euro investor's return on US stocks. Latest: 9.00 pts (11 Dec 2026), percentile 82.72 of its own history since 2000.
+- [Cornerstone Dollar Effect](https://monitor.cstone-lab.com/dollar-effect/): What the dollar did to a euro investor's return on US stocks. Latest: 9.67 pts (15 Dec 2026), percentile 83.02 of its own history since 2000.
 
 ## Methods
 
@@ -67,6 +68,11 @@ Insider transactions are taken from filings to the SEC and grouped by filing mon
 Among US companies above $2bn, the share that cut their share count by 2% or more over the last year minus the share that raised it by 2% or more: buybacks net of issuance, counted by company.
 
 Each month, for every US domestic common stock above $2bn in market value at the previous month-end, the share count in its latest filed accounts is compared with the count twelve months earlier, using only figures already filed at that date and no older than 200 days. Companies with a stock split in between are left out. The index is the share of companies whose count fell by 2% or more minus the share whose count rose by 2% or more, in percentage points (the number of companies at the latest reading). Share counts come from quarterly filings, so the index reflects decisions taken one to two quarters earlier. History begins in January 2001, when about 580 companies qualified, against about 1,570 today. Any change to this methodology will be recorded on this page.
+
+### Cornerstone Reinvestment Rate
+Capital spending as a share of operating cash flow over the last twelve months, for the ten largest non-financial US companies by market value. Until 2025 these companies always reinvested a smaller share of their cash than other non-financial US companies above $2bn; since August 2025 they have reinvested a larger one.
+
+Each month, US domestic common stocks above $2bn in market value at the previous month-end are taken, leaving out financial and real estate companies. For each company, capital spending and operating cash flow over the last twelve months are read from the latest accounts already filed at that date, filed no more than 200 days earlier and covering a period that ended no more than 270 days earlier; recent listings without twelve-month figures are left out. The index is total capital spending divided by total operating cash flow for the ten largest companies by market value at the previous month-end, in %. The same ratio is calculated for all the other qualifying companies as a comparison (the number of companies in total at the latest reading). Capital spending is cash spent on property and equipment; assets taken on through finance leases are not included, so heavy lease users are understated. As a guard against data errors, a month-end market value below a fifth or above five times the company's own twelve-month median is ignored. Delisted companies are included for the months they qualified. Figures come from quarterly filings, so the index reflects spending one to two quarters earlier. The ten-company line can be moved by one large spender: at the December 2026 reading Amazon accounted for about 11 points. History begins in January 2001. Any change to this methodology will be recorded on this page.
 
 ### Cornerstone Factor Monitor
 Returns of the market, size, value, profitability, investment and momentum factors since July 1963: the last twelve months against history, distance from peak, and every calendar year. For factors current to the last close, see Cornerstone Daily Factors.

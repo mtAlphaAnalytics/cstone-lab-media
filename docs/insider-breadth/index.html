@@ -25,9 +25,9 @@ h1{font-size:36px;line-height:1.15;margin:0 0 10px} h2{font-size:20px;margin:44p
 .btns button.on{border-color:var(--acc);color:var(--txt)}
 .chart{position:relative} .chart svg{width:100%;height:auto;display:block} .card svg{display:block} .g{stroke:var(--grid);stroke-width:1} .z{stroke:var(--sec);stroke-width:1}
 .ax{fill:var(--sec);font-size:12px;font-family:Inter,sans-serif}
-.line{fill:none;stroke:var(--acc);stroke-width:2.2} .avg{stroke:var(--sec);stroke-dasharray:4 4} .cross{stroke:var(--sec);stroke-width:1}
+.line{fill:none;stroke:var(--acc);stroke-width:2.2} .line2{fill:none;stroke:var(--sec);stroke-width:1.6} .avg{stroke:var(--sec);stroke-dasharray:4 4} .cross{stroke:var(--sec);stroke-width:1}
 .legend{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;color:var(--sec);font-size:13px;margin:4px 0 8px} .legend span{display:flex;align-items:center;gap:8px}
-.sw{display:inline-block;width:22px;height:0;border-top:2.4px solid var(--acc)} .sw.d{border-top:1.5px dashed var(--sec)} .sw.b{height:10px;border:0;background:rgba(194,165,94,.18)}
+.sw{display:inline-block;width:22px;height:0;border-top:2.4px solid var(--acc)} .sw.d{border-top:1.5px dashed var(--sec)} details.names{margin-top:28px} details.names summary{display:inline-block;cursor:pointer;list-style:none;border:1px solid var(--grid);border-radius:8px;padding:9px 14px;color:var(--fg,#F2F4F7);font-size:14px} details.names summary::-webkit-details-marker{display:none} details.names summary:hover{border-color:var(--acc)} details.names[open] summary{border-color:var(--acc);margin-bottom:14px} details.names .nsel{display:block;margin:0 0 12px;color:var(--sec);font-size:14px} details.names select{margin-left:8px;background:#11161D;color:#F2F4F7;border:1px solid var(--grid);border-radius:6px;padding:6px 8px;font-size:14px} details.names th{white-space:normal;vertical-align:bottom;min-width:70px} details.names td.l,details.names th.l{text-align:left} details.names td.r,details.names th.r{text-align:right} .sw.c{border-top:1.6px solid var(--sec)} .sw.b{height:10px;border:0;background:rgba(194,165,94,.18)}
 .tip{position:absolute;pointer-events:none;background:#161C25;border:1px solid var(--grid);border-radius:6px;padding:6px 10px;font-size:13px;display:none;white-space:nowrap}
 .tw{overflow-x:auto} table{width:100%;border-collapse:collapse;font-size:15px} th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--grid);white-space:nowrap}
 th{color:var(--sec);font-weight:600;font-size:13px} td:nth-child(n+2),th:nth-child(n+2){text-align:right}
@@ -54,6 +54,7 @@ a{color:var(--acc)}
 <div class="legend"><span><i class="sw"></i>Cornerstone Insider Buying Breadth</span><span><i class="sw d"></i>Average since 2010 14.46%</span><span><i class="sw b"></i>Normal range, 10th to 90th percentile</span><button class="dl">Download chart</button></div>
 <div class="chart" id="c1"><div class="svgwrap"></div><div class="tip"></div></div></div>
 
+
 <h2>Previous instances</h2><p class="note">Every earlier stretch of readings at or below today's 11.62%, most recent first (43 since January 2010; the last eight shown). A description of the record, not a forecast.</p>
 <div class="tw"><table><thead><tr><th>From</th><th>To</th><th>Readings</th><th>Lowest reading</th></tr></thead><tbody><tr><td>Jul 2026</td><td>Jul 2026</td><td>1</td><td>6.85% <span class="s" style="min-width:0">Jul 2026</span></td></tr><tr><td>Apr 2026</td><td>Apr 2026</td><td>1</td><td>9.18% <span class="s" style="min-width:0">Apr 2026</span></td></tr><tr><td>Jan 2026</td><td>Jan 2026</td><td>1</td><td>10.22% <span class="s" style="min-width:0">Jan 2026</span></td></tr><tr><td>Sep 2025</td><td>Sep 2025</td><td>1</td><td>10.01% <span class="s" style="min-width:0">Sep 2025</span></td></tr><tr><td>Jun 2025</td><td>Jul 2025</td><td>2</td><td>10.12% <span class="s" style="min-width:0">Jul 2025</span></td></tr><tr><td>Jan 2025</td><td>Jan 2025</td><td>1</td><td>8.31% <span class="s" style="min-width:0">Jan 2025</span></td></tr><tr><td>Sep 2024</td><td>Nov 2024</td><td>3</td><td>8.46% <span class="s" style="min-width:0">Sep 2024</span></td></tr><tr><td>Jul 2024</td><td>Jul 2024</td><td>1</td><td>6.99% <span class="s" style="min-width:0">Jul 2024</span></td></tr></tbody></table></div>
 <h2>Methodology</h2><p class="note">Insider transactions are taken from filings to the SEC and grouped by filing month. A company counts if it is a US domestic common stock with a market capitalisation above $2bn at the filing date and its insiders reported at least one open-market purchase or sale in that month (680 companies in the latest month). Companies are matched to filings by ticker symbol. The index is the share of those companies with at least one open-market purchase. Grants, option exercises and other transactions that are not open-market trades are excluded. History begins in January 2010; the number of qualifying companies roughly doubles over the period, so early and recent readings rest on different counts. Readings are lower in January, April, July and October, when insiders are usually barred from trading around earnings. The underlying filings are published in quarterly batches, so the latest reading trails the calendar by one to three months. Any change to this methodology will be recorded on this page.</p>
@@ -79,13 +80,13 @@ function cmChart(el, D){
       `<div class="k"><div class="v">${rank.toFixed(2)}</div><div class="l">Percentile of the latest reading within the ${win}</div></div>`;
     const wl=el.parentNode.querySelector('.wlabel'); if(wl) wl.textContent=win;}
   function exportPNG(){const svg=el.querySelector('svg'); if(!svg) return; const vb=svg.viewBox.baseVal, W=vb.width, H=vb.height;
-    const css=`.g{stroke:#2A313C;stroke-width:1}.z{stroke:#8A94A6;stroke-width:1}.ax{fill:#8A94A6;font-size:12px;font-family:Inter,Helvetica,Arial,sans-serif}.line{fill:none;stroke:#C2A55E;stroke-width:2.2}.avg{stroke:#8A94A6;stroke-dasharray:4 4}.cross,.cd,.hit{display:none}`;
+    const css=`.g{stroke:#2A313C;stroke-width:1}.z{stroke:#8A94A6;stroke-width:1}.ax{fill:#8A94A6;font-size:12px;font-family:Inter,Helvetica,Arial,sans-serif}.line{fill:none;stroke:#C2A55E;stroke-width:2.2}.line2{fill:none;stroke:#8A94A6;stroke-width:1.6}.avg{stroke:#8A94A6;stroke-dasharray:4 4}.cross,.cd,.hit{display:none}`;
     const inner=svg.innerHTML, P=24, TH=78, FH=40, TW=W+2*P, TT=H+TH+FH;
     const items=(D.legend||[]).map(it=>({...it,label:it.label.replace('{name}',D.names?D.names[D.key]:'')}));
     const title=D.names?`${D.fname||'Cornerstone Factor Monitor'} · ${D.names[D.key]}`:(D.title||''); const esc=x=>x.replace(/&/g,'&amp;').replace(/</g,'&lt;');
     const out=`<svg xmlns="http://www.w3.org/2000/svg" width="${TW}" height="${TT}" viewBox="0 0 ${TW} ${TT}"><style>${css}</style><rect width="100%" height="100%" fill="#0B0F14"/>`+
       `<text x="${P}" y="34" fill="#F2F4F7" font-family="Inter,Helvetica,Arial,sans-serif" font-size="20" font-weight="700">${esc(title)}</text>`+
-      (()=>{let x=P,o='';for(const it of items){const sw=it.t==='line'?`<line x1="${x}" x2="${x+22}" y1="56" y2="56" stroke="#C2A55E" stroke-width="2.4"/>`:it.t==='dash'?`<line x1="${x}" x2="${x+22}" y1="56" y2="56" stroke="#8A94A6" stroke-width="1.5" stroke-dasharray="4 4"/>`:`<rect x="${x}" y="51" width="22" height="10" fill="#C2A55E" fill-opacity="0.18"/>`;
+      (()=>{let x=P,o='';for(const it of items){const sw=it.t==='line'?`<line x1="${x}" x2="${x+22}" y1="56" y2="56" stroke="#C2A55E" stroke-width="2.4"/>`:it.t==='cmp'?`<line x1="${x}" x2="${x+22}" y1="56" y2="56" stroke="#8A94A6" stroke-width="1.6"/>`:it.t==='dash'?`<line x1="${x}" x2="${x+22}" y1="56" y2="56" stroke="#8A94A6" stroke-width="1.5" stroke-dasharray="4 4"/>`:`<rect x="${x}" y="51" width="22" height="10" fill="#C2A55E" fill-opacity="0.18"/>`;
         o+=sw+`<text x="${x+30}" y="60" fill="#8A94A6" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13">${esc(it.label)}</text>`; x+=30+it.label.length*7.2+26;} return o;})()+
       `<g transform="translate(${P},${TH})">${inner}</g>`+
       `<text x="${P}" y="${TT-14}" fill="#8A94A6" font-family="Inter,Helvetica,Arial,sans-serif" font-size="12">Cornerstone Lab · monitor.cstone-lab.com · data as of ${esc(D.asof||'')}. Research and education only.</text></svg>`;
@@ -98,9 +99,10 @@ function cmChart(el, D){
     const start=years? end-years*365.25*864e5 : all[0];
     const idx=all.map((t,i)=>i).filter(i=>all[i]>=start&&V[i]!==null);
     const ts=idx.map(i=>all[i]), vs=idx.map(i=>V[i]);
+    const C=D.cmp?idx.map(i=>D.cmp[i]):null, Cv=C?C.filter(v=>v!==null):[];
     const x0=ts[0],x1=ts[ts.length-1]; const hasB=D.base!==null;
     const band=D.band?D.band[D.key]:null;
-    let mn=Math.min(...vs,hasB?D.base:Infinity,band?band[0]:Infinity), mx=Math.max(...vs,hasB?D.base:-Infinity,band?band[1]:-Infinity);
+    let mn=Math.min(...vs,...Cv,hasB?D.base:Infinity,band?band[0]:Infinity), mx=Math.max(...vs,...Cv,hasB?D.base:-Infinity,band?band[1]:-Infinity);
     const step=nice(mx-mn), dec=step>=1?0:(step>=0.5?1:2);
     let lo=Math.floor(mn/step)*step; if(mn-lo<step*0.25) lo-=step; if(mn>=0&&lo<0) lo=0;
     let hi=Math.ceil(mx/step)*step; if(hi-mx<step*0.25) hi+=step;
@@ -114,6 +116,7 @@ function cmChart(el, D){
     else {let lastx=-1e9; for(let i=1;i<ts.length;i++){const d=new Date(ts[i]),p=new Date(ts[i-1]); if(d.getUTCMonth()!=p.getUTCMonth()&&d.getUTCMonth()%3==0){const xx=X(ts[i]); if(xx-lastx>64&&xx<W-R-24){s+=`<text x="${xx}" y="${H-12}" class="ax" text-anchor="middle">${M[d.getUTCMonth()]} ${String(d.getUTCFullYear()).slice(2)}</text>`; lastx=xx;}}}}
     if(band) s+=`<rect x="${L}" y="${Y(band[1])}" width="${W-L-R}" height="${Y(band[0])-Y(band[1])}" fill="#C2A55E" fill-opacity="0.08"/>`;
     if(hasB&&D.base>=lo&&D.base<=hi&&!(D.base===0&&lo<0)) s+=`<line x1="${L}" x2="${W-R}" y1="${Y(D.base)}" y2="${Y(D.base)}" class="avg"/>`;
+    if(C) s+=`<polyline class="line2" points="${ts.map((t,i)=>C[i]===null?null:X(t).toFixed(1)+','+Y(C[i]).toFixed(1)).filter(p=>p).join(' ')}"/>`;
     s+=`<polyline class="line" points="${ts.map((t,i)=>X(t).toFixed(1)+','+Y(vs[i]).toFixed(1)).join(' ')}"/>`;
     s+=`<line class="cross cx" y1="${T}" y2="${H-B}" style="display:none"/><circle class="cd" r="4.5" fill="#F2F4F7" style="display:none"/>`;
     s+=`<rect x="${L}" y="${T}" width="${W-L-R}" height="${H-T-B}" fill="transparent" class="hit"/></svg>`;
@@ -123,7 +126,7 @@ function cmChart(el, D){
       const t=x0+(sx-L)/(W-L-R)*(x1-x0); let k=0,b=Infinity; ts.forEach((u,i)=>{const dd=Math.abs(u-t); if(dd<b){b=dd;k=i;}});
       const xx=X(ts[k]), yy=Y(vs[k]); cx.setAttribute('x1',xx);cx.setAttribute('x2',xx);cx.style.display='';cd.setAttribute('cx',xx);cd.setAttribute('cy',yy);cd.style.display='';
       const d=new Date(ts[k]); const ds=D.monthly?`${M[d.getUTCMonth()]} ${d.getUTCFullYear()}`:`${d.getUTCDate()} ${M[d.getUTCMonth()]} ${d.getUTCFullYear()}`;
-      tip.innerHTML=`<b>${vs[k].toFixed(2)}${D.unit}</b> · ${ds}`;
+      tip.innerHTML=`<b>${vs[k].toFixed(2)}${D.unit}</b> · ${ds}`+(C&&C[k]!==null?`<br><span style="color:#8A94A6">${D.cmpShort}: ${C[k].toFixed(2)}${D.unit}</span>`:'');
       tip.style.display='block'; const left=xx*r.width/W; tip.style.left=Math.min(Math.max(left-70,0),r.width-170)+'px'; tip.style.top=Math.max(yy*r.height/H-46,0)+'px';}
     function out(){cx.style.display='none';cd.style.display='none';tip.style.display='none';}
     hit.addEventListener('mousemove',move); hit.addEventListener('touchmove',move,{passive:true}); hit.addEventListener('mouseleave',out); hit.addEventListener('touchend',out);

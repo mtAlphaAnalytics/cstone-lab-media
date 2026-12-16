@@ -6,22 +6,23 @@ Publisher: Cornerstone Lab (https://cstone-lab.com/). LinkedIn: https://www.link
 
 
 ## Valuation
-- [Cornerstone CAPE](https://monitor.cstone-lab.com/cape/): S&P 500 price against ten years of inflation-adjusted profit. Latest: 37.45 (10 Dec 2026), percentile 92.11 of its own history since 2007.
-- [Cornerstone Price vs Profit](https://monitor.cstone-lab.com/price-profit/): Are investors paying more or less for each dollar of S&P 500 profit than a year ago. Latest: -23.48% (11 Dec 2026), percentile 14.91 of its own history since 2000.
+- [Cornerstone CAPE](https://monitor.cstone-lab.com/cape/): S&P 500 price against ten years of inflation-adjusted profit. Latest: 37.11 (14 Dec 2026), percentile 92.11 of its own history since 2007.
+- [Cornerstone Price vs Profit](https://monitor.cstone-lab.com/price-profit/): Are investors paying more or less for each dollar of S&P 500 profit than a year ago. Latest: -25.32% (15 Dec 2026), percentile 13.66 of its own history since 2000.
 
 ## Market structure
-- [Cornerstone Concentration Index](https://monitor.cstone-lab.com/concentration/): Share of S&P 500 market value in the ten largest companies. Latest: 38.12% (11 Dec 2026), percentile 94.66 of its own history since 1998.
-- [Cornerstone Leadership Index](https://monitor.cstone-lab.com/leadership/): How much of the S&P 500's move came from just ten companies. Latest: 51.01% (11 Dec 2026), percentile 97.60 of its own history since 1999.
-- [Cornerstone Correlation Index](https://monitor.cstone-lab.com/correlation/): How closely the 500 largest US stocks move together. Latest: 21.10% (11 Dec 2026), percentile 32.63 of its own history since 1999.
+- [Cornerstone Concentration Index](https://monitor.cstone-lab.com/concentration/): Share of S&P 500 market value in the ten largest companies. Latest: 38.03% (15 Dec 2026), percentile 94.36 of its own history since 1998.
+- [Cornerstone Leadership Index](https://monitor.cstone-lab.com/leadership/): How much of the S&P 500's move came from just ten companies. Latest: 53.28% (15 Dec 2026), percentile 98.80 of its own history since 1999.
+- [Cornerstone Correlation Index](https://monitor.cstone-lab.com/correlation/): How closely the 500 largest US stocks move together. Latest: 21.35% (15 Dec 2026), percentile 33.23 of its own history since 1999.
 
 ## Positioning and company behaviour
-- [Cornerstone Crowding Index](https://monitor.cstone-lab.com/crowding/): Median short interest across US common stocks above $2bn. Latest: 4.88% (13 Nov 2026), percentile 97.18 of its own history since 2018.
+- [Cornerstone Crowding Index](https://monitor.cstone-lab.com/crowding/): Median short interest across US common stocks above $2bn. Latest: 4.96% (30 Nov 2026), percentile 97.20 of its own history since 2018.
 - [Cornerstone Insider Buying Breadth](https://monitor.cstone-lab.com/insider-breadth/): Share of US companies whose insiders bought their own shares on the open market. Latest: 11.62% (Sep 2026), percentile 30.85 of its own history since 2010.
-- [Cornerstone Share Count Breadth](https://monitor.cstone-lab.com/share-count-breadth/): Share of US companies shrinking their share count, net of those growing it. Latest: 10.50 pts (11 Dec 2026), percentile 89.42 of its own history since 2001.
+- [Cornerstone Share Count Breadth](https://monitor.cstone-lab.com/share-count-breadth/): Share of US companies shrinking their share count, net of those growing it. Latest: 10.51 pts (15 Dec 2026), percentile 89.42 of its own history since 2001.
+- [Cornerstone Reinvestment Rate](https://monitor.cstone-lab.com/reinvestment/): How much of their operating cash flow the ten largest US companies spend on capital projects. Latest: 61.75% (15 Dec 2026), percentile 99.68 of its own history since 2001.
 
 ## Factors
-- [Cornerstone Factor Monitor](https://monitor.cstone-lab.com/factors/): Factor furthest from its usual level: Profitability, 12 months to Sep 2026. Latest: -15.70% (Sep 2026), percentile 2.54 of its own history since 1963.
-- [Cornerstone Daily Factors](https://monitor.cstone-lab.com/daily-factors/): Factor furthest from its usual level: Market, 12 months to 10 December 2026. Latest: -0.74% (10 Dec 2026), percentile 13.17 of its own history since 2009.
+- [Cornerstone Factor Monitor](https://monitor.cstone-lab.com/factors/): Factor furthest from its usual level: Profitability, 12 months to Oct 2026. Latest: -9.04% (Oct 2026), percentile 6.94 of its own history since 1963.
+- [Cornerstone Daily Factors](https://monitor.cstone-lab.com/daily-factors/): Factor furthest from its usual level: Quality, 12 months to 14 December 2026. Latest: +13.76% (14 Dec 2026), percentile 91.22 of its own history since 2009.
 
 ## Currency
-- [Cornerstone Dollar Effect](https://monitor.cstone-lab.com/dollar-effect/): What the dollar did to a euro investor's return on US stocks. Latest: 9.00 pts (11 Dec 2026), percentile 82.72 of its own history since 2000.
+- [Cornerstone Dollar Effect](https://monitor.cstone-lab.com/dollar-effect/): What the dollar did to a euro investor's return on US stocks. Latest: 9.67 pts (15 Dec 2026), percentile 83.02 of its own history since 2000.
