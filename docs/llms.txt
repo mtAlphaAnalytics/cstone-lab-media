@@ -6,7 +6,7 @@ Publisher: Cornerstone Lab (https://cstone-lab.com/). LinkedIn: https://www.link
 
 
 ## Valuation
-- [Cornerstone CAPE](https://monitor.cstone-lab.com/cape/): S&P 500 price against ten years of inflation-adjusted profit. Latest: 37.11 (14 Dec 2026), percentile 92.11 of its own history since 2007.
+- [Cornerstone CAPE](https://monitor.cstone-lab.com/cape/): S&P 500 price against ten years of inflation-adjusted profit. Latest: 36.65 (15 Dec 2026), percentile 89.91 of its own history since 2007.
 - [Cornerstone Price vs Profit](https://monitor.cstone-lab.com/price-profit/): Are investors paying more or less for each dollar of S&P 500 profit than a year ago. Latest: -25.32% (15 Dec 2026), percentile 13.66 of its own history since 2000.
 
 ## Market structure
@@ -22,7 +22,7 @@ Publisher: Cornerstone Lab (https://cstone-lab.com/). LinkedIn: https://www.link
 
 ## Factors
 - [Cornerstone Factor Monitor](https://monitor.cstone-lab.com/factors/): Factor furthest from its usual level: Profitability, 12 months to Oct 2026. Latest: -9.04% (Oct 2026), percentile 6.94 of its own history since 1963.
-- [Cornerstone Daily Factors](https://monitor.cstone-lab.com/daily-factors/): Factor furthest from its usual level: Quality, 12 months to 14 December 2026. Latest: +13.76% (14 Dec 2026), percentile 91.22 of its own history since 2009.
+- [Cornerstone Daily Factors](https://monitor.cstone-lab.com/daily-factors/): Factor furthest from its usual level: Quality, 12 months to 15 December 2026. Latest: +12.90% (15 Dec 2026), percentile 89.27 of its own history since 2009.
 
 ## Currency
 - [Cornerstone Dollar Effect](https://monitor.cstone-lab.com/dollar-effect/): What the dollar did to a euro investor's return on US stocks. Latest: 9.67 pts (15 Dec 2026), percentile 83.02 of its own history since 2000.
